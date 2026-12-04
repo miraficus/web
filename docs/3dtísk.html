@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalkulačka 3D tisku</title>
+  <script>
+    function readLocal(key) {
+      try { return localStorage.getItem(key); } catch { return null; }
+    }
+
+    function writeLocal(key, value) {
+      try { localStorage.setItem(key, value); } catch { /* Výpočet funguje i bez úložiště. */ }
+    }
+
+    const savedTheme = readLocal('theme');
+    document.documentElement.dataset.theme = ['light', 'dark'].includes(savedTheme)
+      ? savedTheme
+      : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  </script>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f3f3f3;
+      --text: #171717;
+      --card-bg: #fff;
+      --primary: #6200ee;
+      --border: #ccc;
+    }
+
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #121212;
+      --text: #fff;
+      --card-bg: #1e1e1e;
+      --primary: #bb86fc;
+      --border: #626262;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 16px;
+      background: var(--bg);
+      color: var(--text);
+      font: 1rem/1.5 system-ui, sans-serif;
+    }
+
+    main { max-width: 760px; margin: auto; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    a { color: var(--primary); }
+    button, input { font: inherit; }
+    #themeToggle {
+      border: 0;
+      border-radius: 8px;
+      background: var(--card-bg);
+      padding: 6px 12px;
+      font-size: 1.4rem;
+      cursor: pointer;
+    }
+
+    h1 { margin: 12px 0 16px; }
+    h2 { margin: 0 0 8px; font-size: 1.15rem; }
+    p { margin: 0 0 12px; }
+    .hint { font-size: .9rem; opacity: .8; }
+    .card {
+      background: var(--card-bg);
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,.1);
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+
+    .fields {
+      display: grid;
+      gap: 12px;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+    }
+
+    label { display: grid; align-content: start; gap: 4px; }
+    input {
+      width: 100%;
+      padding: 8px;
+      color: var(--text);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+
+    :focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+    [aria-invalid="true"] { border-color: #e05260; }
+    #result { border-left: 4px solid var(--primary); }
+    #total { color: var(--primary); font-size: clamp(1.7rem, 6vw, 2.4rem); font-weight: 750; }
+    #status { margin: 0; }
+    dl { margin: 12px 0 0; }
+    dl > div {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      border-top: 1px solid var(--border);
+      padding: 6px 0;
+    }
+
+    dd { margin: 0; text-align: right; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="./">← Zpět na hlavní stránku</a>
+      <button id="themeToggle" type="button" aria-label="Přepnout barevný motiv"></button>
+    </header>
+    <h1>Kalkulačka 3D tisku</h1>
+
+    <form id="calculator" novalidate>
+      <section class="card" aria-labelledby="jobTitle">
+        <h2 id="jobTitle">Údaje o výtisku</h2>
+        <p class="hint">Z Bambu Studia opiš hmotnost filamentu ze sloupce „Celkem“ a celkový čas tisku.</p>
+        <div class="fields">
+          <label>Spotřeba filamentu (g)
+            <input id="grams" inputmode="decimal" placeholder="100,13" required>
+          </label>
+          <label>Celkový čas – hodiny
+            <input id="hours" inputmode="numeric" placeholder="3">
+          </label>
+          <label>Celkový čas – minuty
+            <input id="minutes" inputmode="numeric" placeholder="24">
+          </label>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="settingsTitle">
+        <h2 id="settingsTitle">Tiskárna a sazby</h2>
+        <p class="hint">Tato nastavení se při úpravě automaticky ukládají do prohlížeče.</p>
+        <div class="fields">
+          <label>Název tiskárny
+            <input id="printer" data-save value="Bambu Lab X1C">
+          </label>
+          <label>Průměrný příkon při tisku (W)
+            <input id="watts" data-save inputmode="decimal" value="0">
+          </label>
+          <label>Cena elektřiny (Kč/kWh)
+            <input id="powerPrice" data-save inputmode="decimal" value="0">
+          </label>
+          <label>Opotřebení tiskárny (Kč/h)
+            <input id="wear" data-save inputmode="decimal" value="0">
+          </label>
+          <label>Cena cívky (Kč)
+            <input id="spoolPrice" data-save inputmode="decimal" placeholder="500" required>
+          </label>
+          <label>Čistá hmotnost filamentu na cívce (g)
+            <input id="spoolGrams" data-save inputmode="decimal" value="1000" required>
+          </label>
+          <label>Přirážka k nákladům (%)
+            <input id="markup" data-save inputmode="decimal" value="20">
+          </label>
+        </div>
+      </section>
+    </form>
+
+    <section class="card" id="result" aria-labelledby="resultTitle">
+      <h2 id="resultTitle">Výsledná cena</h2>
+      <div aria-live="polite" aria-atomic="true">
+        <output id="total" form="calculator">—</output>
+        <p class="hint" id="status"></p>
+      </div>
+      <dl>
+        <div><dt>Filament</dt><dd id="materialCost">—</dd></div>
+        <div><dt>Elektřina</dt><dd id="energyCost">—</dd></div>
+        <div><dt>Opotřebení tiskárny</dt><dd id="wearCost">—</dd></div>
+        <div><dt>Náklady celkem</dt><dd id="baseCost">—</dd></div>
+        <div><dt>Přirážka</dt><dd id="markupCost">—</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <script>
+    const themeToggle = document.getElementById('themeToggle');
+
+    function updateThemeToggle() {
+      const dark = document.documentElement.dataset.theme === 'dark';
+      themeToggle.textContent = dark ? '🌞' : '🌙';
+      themeToggle.setAttribute('aria-label', dark ? 'Zapnout světlý režim' : 'Zapnout tmavý režim');
+    }
+
+    themeToggle.addEventListener('click', () => {
+      const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      document.documentElement.dataset.theme = theme;
+      writeLocal('theme', theme);
+      updateThemeToggle();
+    });
+    updateThemeToggle();
+
+    const settingsKey = '3d-print-settings';
+    const form = document.getElementById('calculator');
+    const settings = form.querySelectorAll('[data-save]');
+    let savedSettings = {};
+    try { savedSettings = JSON.parse(readLocal(settingsKey)) ?? {}; } catch { /* Použijí se výchozí hodnoty. */ }
+    for (const field of settings) {
+      if (typeof savedSettings[field.id] === 'string') field.value = savedSettings[field.id];
+    }
+
+    const currency = new Intl.NumberFormat('cs-CZ', { style: 'currency', currency: 'CZK' });
+    const outputIds = ['materialCost', 'energyCost', 'wearCost', 'baseCost', 'markupCost', 'total'];
+    const status = document.getElementById('status');
+
+    function readNumber(id, { integer = false, positive = false } = {}) {
+      const field = document.getElementById(id);
+      const raw = field.value.trim();
+      const number = Number(raw.replace(',', '.'));
+      const format = integer ? /^\d+$/ : /^(?:\d+(?:[.,]\d+)?|[.,]\d+)$/;
+      const invalid = raw !== '' && (!format.test(raw) || !Number.isFinite(number) || (positive && number === 0));
+      field.setAttribute('aria-invalid', String(invalid));
+      if (invalid) return NaN;
+      return raw === '' && field.required ? null : number;
+    }
+
+    function renderCosts(costs = []) {
+      outputIds.forEach((id, index) => {
+        document.getElementById(id).textContent = costs.length ? currency.format(costs[index]) : '—';
+      });
+    }
+
+    function calculate() {
+      const grams = readNumber('grams');
+      const hours = readNumber('hours', { integer: true });
+      const minutes = readNumber('minutes', { integer: true });
+      const watts = readNumber('watts');
+      const powerPrice = readNumber('powerPrice');
+      const wear = readNumber('wear');
+      const spoolPrice = readNumber('spoolPrice');
+      const spoolGrams = readNumber('spoolGrams', { positive: true });
+      const markup = readNumber('markup');
+      const duration = hours + minutes / 60;
+
+      if ([grams, hours, minutes, watts, powerPrice, wear, spoolPrice, spoolGrams, markup].some(Number.isNaN)) {
+        renderCosts();
+        status.textContent = 'Zkontroluj označená pole. Hmotnost cívky musí být větší než nula a čas se zadává v celých hodinách a minutách.';
+        return;
+      }
+
+      if ([grams, spoolPrice, spoolGrams].includes(null) || duration === 0) {
+        renderCosts();
+        status.textContent = 'Vyplň spotřebu filamentu, dobu tisku, cenu a hmotnost cívky.';
+        return;
+      }
+
+      const material = grams / spoolGrams * spoolPrice;
+      const energy = watts / 1000 * duration * powerPrice;
+      const machine = wear * duration;
+      const base = material + energy + machine;
+      const extra = base * markup / 100;
+      const costs = [material, energy, machine, base, extra, base + extra];
+      if (!costs.every(Number.isFinite)) {
+        renderCosts();
+        status.textContent = 'Zadané hodnoty jsou příliš vysoké pro výpočet.';
+        return;
+      }
+
+      status.textContent = '';
+      renderCosts(costs);
+    }
+
+    form.addEventListener('submit', event => event.preventDefault());
+    form.addEventListener('input', event => {
+      if (event.target.hasAttribute('data-save')) {
+        const values = Object.fromEntries([...settings].map(field => [field.id, field.value]));
+        writeLocal(settingsKey, JSON.stringify(values));
+      }
+      calculate();
+    });
+    calculate();
+  </script>
+</body>
+</html>
