@@ -1,6 +1,20 @@
 [
   {
     "platform": "PS5",
+    "ppsa": "PPSA11386",
+    "title": "007 First Light",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA04333",
+    "title": "20th Anniversary Digital Artbook",
+    "minFw": 3.33,
+    "fwDisplay": "03.33 ➔ 04.81"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA29764",
     "title": "20th Century Beauties",
     "minFw": 1.0,
@@ -57,6 +71,20 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA07571",
+    "title": "4K Movies",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 09.96"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA37244",
+    "title": "70年代風ロボットアニメ ゲッP-X 体験版",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA08889",
     "title": "99 Moves",
     "minFw": 5.8,
@@ -106,13 +134,6 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA05366",
-    "title": "A Plague Tale: Requiem",
-    "minFw": 5.8,
-    "fwDisplay": "05.80 ➔ 07.32"
-  },
-  {
-    "platform": "PS5",
     "ppsa": "PPSA02785",
     "title": "A Plague Tale: Requiem",
     "minFw": 5.8,
@@ -120,7 +141,21 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA05366",
+    "title": "A Plague Tale: Requiem",
+    "minFw": 5.8,
+    "fwDisplay": "05.80 ➔ 07.32"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA19006",
+    "title": "A Quiet Place: The Road Ahead",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA19007",
     "title": "A Quiet Place: The Road Ahead",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -134,8 +169,22 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA05311",
+    "title": "A YEAR OF SPRINGS",
+    "minFw": 5.2,
+    "fwDisplay": "05.02"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA22995",
+    "title": "AAA Dynamic Scenes",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA22996",
-    "title": "AAA Dynamic Scenes - Tropical Skeleton Dance Dynamic Scene",
+    "title": "AAA Dynamic Scenes",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -176,14 +225,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA05926",
+    "ppsa": "PPSA05925",
     "title": "ANNO: Mutationem",
     "minFw": 1.0,
     "fwDisplay": "01.00 ➔ 04.80"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA05925",
+    "ppsa": "PPSA05926",
     "title": "ANNO: Mutationem",
     "minFw": 1.0,
     "fwDisplay": "01.00 ➔ 04.80"
@@ -198,6 +247,13 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA16810",
+    "title": "ARK Survival Ascended",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA17101",
     "title": "ARK Survival Ascended",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -281,6 +337,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA14734",
+    "title": "Aero Chord - Boundless",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA07948",
     "title": "After Us",
     "minFw": 7.64,
@@ -302,6 +365,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA05351",
+    "title": "Aimlabs",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA21588",
     "title": "Akimbot",
     "minFw": 9.96,
@@ -310,6 +380,13 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA02571",
+    "title": "Alan Wake 2",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA02572",
     "title": "Alan Wake 2",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -358,6 +435,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA08312",
+    "title": "Aliens: Dark Descent",
+    "minFw": 7.32,
+    "fwDisplay": "07.32 ➔ 08.32"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA08313",
     "title": "Aliens: Dark Descent",
     "minFw": 7.32,
@@ -376,6 +460,13 @@
     "title": "Aliens: Fireteam Elite (PS5)",
     "minFw": 3.33,
     "fwDisplay": "03.33 ➔ 09.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA08135",
+    "title": "Alone in the Dark",
+    "minFw": 9.32,
+    "fwDisplay": "09.32"
   },
   {
     "platform": "PS5",
@@ -470,6 +561,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA04719",
+    "title": "Anno 1800 Console Edition",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA04716",
     "title": "Anno 1800 Console Edition",
     "minFw": 1.0,
@@ -505,10 +603,24 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA20423",
+    "title": "Another Crab's Treasure",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA21703",
     "title": "Ante Chamber",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA02426",
+    "title": "Antonio Carraro Pack",
+    "minFw": 3.33,
+    "fwDisplay": "03.33 ➔ 09.32"
   },
   {
     "platform": "PS5",
@@ -561,7 +673,7 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01784",
+    "ppsa": "PPSA01783",
     "title": "Apple TV",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -569,6 +681,13 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA01782",
+    "title": "Apple TV",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01784",
     "title": "Apple TV",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -589,7 +708,7 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA04020",
+    "ppsa": "PPSA04039",
     "title": "Arcadegeddon",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -604,6 +723,13 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA04022",
+    "title": "Arcadegeddon",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA04020",
     "title": "Arcadegeddon",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -631,8 +757,22 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA16833",
+    "title": "Arkham Trilogy Pack",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA18538",
     "title": "Arknights: Endfield",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA35025",
+    "title": "Artifact Seekers",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -652,8 +792,22 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA17296",
+    "title": "Asphalt Legends",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA07230",
-    "title": "Assassin's Creed Mirage - The Forty Thieves",
+    "title": "Assassin's Creed® Mirage",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 07.96"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA07231",
+    "title": "Assassin's Creed® Mirage",
     "minFw": 1.0,
     "fwDisplay": "01.00 ➔ 07.96"
   },
@@ -668,36 +822,36 @@
     "platform": "PS5",
     "ppsa": "PPSA01491",
     "title": "Assassin's Creed® Valhalla",
-    "minFw": 1.2,
-    "fwDisplay": "01.20 ➔ 06.80"
-  },
-  {
-    "platform": "PS5",
-    "ppsa": "PPSA01490",
-    "title": "Assassin's Creed® Valhalla",
-    "minFw": 1.2,
-    "fwDisplay": "01.20 ➔ 06.80"
-  },
-  {
-    "platform": "PS5",
-    "ppsa": "PPSA01504",
-    "title": "Assassin's Creed® Valhalla",
-    "minFw": 1.2,
-    "fwDisplay": "01.20 ➔ 06.80"
-  },
-  {
-    "platform": "PS5",
-    "ppsa": "PPSA01532",
-    "title": "Assassin's Creed® Valhalla",
-    "minFw": 6.8,
-    "fwDisplay": "06.80"
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 04.80"
   },
   {
     "platform": "PS5",
     "ppsa": "PPSA01533",
     "title": "Assassin's Creed® Valhalla",
-    "minFw": 6.8,
-    "fwDisplay": "06.80"
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01490",
+    "title": "Assassin's Creed® Valhalla",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 04.80"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01504",
+    "title": "Assassin's Creed® Valhalla",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 04.80"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01532",
+    "title": "Assassin's Creed® Valhalla",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -705,6 +859,13 @@
     "title": "Assassin's Creed® Shadows - Thrown to the Dogs",
     "minFw": 1.0,
     "fwDisplay": "01.00 ➔ 09.96"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA28183",
+    "title": "Assassin's Creed™ Black Flag Resynced",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -750,6 +911,20 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA28343",
+    "title": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land - Demo",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA03388",
+    "title": "Atlas Fallen",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 09.32"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA03390",
     "title": "Atlas Fallen",
     "minFw": 1.0,
@@ -775,6 +950,13 @@
     "title": "Auto Chess",
     "minFw": 6.2,
     "fwDisplay": "06.02"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA35173",
+    "title": "Avatar Island",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -841,6 +1023,20 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA01969",
+    "title": "BB Pod Chiral Gold Color Scheme",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01968",
+    "title": "BB Pod Chiral Gold Colour Scheme",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA01558",
     "title": "BIOHAZARD VILLAGE",
     "minFw": 1.0,
@@ -862,6 +1058,20 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA01649",
+    "title": "BO6 - PS5 Digital Premium License Breakout",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 08.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01696",
+    "title": "Back 4 Blood",
+    "minFw": 6.2,
+    "fwDisplay": "06.02"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA01695",
     "title": "Back 4 Blood",
     "minFw": 6.2,
@@ -873,6 +1083,13 @@
     "title": "Back to the Future Special Pack",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA15272",
+    "title": "Backpack Hero",
+    "minFw": 9.32,
+    "fwDisplay": "09.32"
   },
   {
     "platform": "PS5",
@@ -897,8 +1114,22 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA21402",
+    "title": "Balatro",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA21401",
     "title": "Balatro",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA14001",
+    "title": "Baldur's Gate 3",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -912,6 +1143,13 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA10054",
+    "title": "Banishers: Ghosts of New Eden",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 07.97"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA10053",
     "title": "Banishers: Ghosts of New Eden",
     "minFw": 1.0,
     "fwDisplay": "01.00 ➔ 07.97"
@@ -981,6 +1219,20 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA13433",
+    "title": "Before Your Eyes",
+    "minFw": 7.0,
+    "fwDisplay": "07.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA08359",
+    "title": "Ben 10: Power Trip!",
+    "minFw": 5.8,
+    "fwDisplay": "05.80"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA08358",
     "title": "Ben 10: Uma super viagem",
     "minFw": 5.8,
@@ -990,6 +1242,13 @@
     "platform": "PS5",
     "ppsa": "PPSA27624",
     "title": "Bendy and the Dark Revival",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA27616",
+    "title": "Bendy and the Ink Machine",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -1023,10 +1282,24 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA33764",
+    "title": "Big Walk",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA19856",
     "title": "Bio Inc. Redemption",
     "minFw": 8.96,
     "fwDisplay": "08.96"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA06254",
+    "title": "Biomutant",
+    "minFw": 6.0,
+    "fwDisplay": "06.00"
   },
   {
     "platform": "PS5",
@@ -1037,10 +1310,10 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA06254",
-    "title": "Biomutant",
-    "minFw": 6.0,
-    "fwDisplay": "06.00"
+    "ppsa": "PPSA24591",
+    "title": "Biped",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -1062,6 +1335,13 @@
     "title": "Bishoujo Battle Mahjong Solitaire",
     "minFw": 3.32,
     "fwDisplay": "03.32"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA22500",
+    "title": "Black Desert",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -1090,6 +1370,13 @@
     "title": "Blade of Darkness",
     "minFw": 6.8,
     "fwDisplay": "06.80"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA26312",
+    "title": "Blades of Fire",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -1163,6 +1450,20 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA27998",
+    "title": "BodyCam GangZone",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA06690",
+    "title": "Bomb Rush Cyberfunk",
+    "minFw": 8.0,
+    "fwDisplay": "08.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA11326",
     "title": "Bomb Rush Cyberfunk",
     "minFw": 8.0,
@@ -1181,6 +1482,34 @@
     "title": "Box To The Beat VR Demo",
     "minFw": 9.0,
     "fwDisplay": "09.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA12475",
+    "title": "Bramble - The Mountain King Demo",
+    "minFw": 6.2,
+    "fwDisplay": "06.02"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA12476",
+    "title": "Bramble - The Mountain King Demo",
+    "minFw": 6.2,
+    "fwDisplay": "06.02"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA09425",
+    "title": "Bramble The Mountain King",
+    "minFw": 7.32,
+    "fwDisplay": "07.32"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA10664",
+    "title": "Braveheart",
+    "minFw": 9.32,
+    "fwDisplay": "09.32 ➔ 09.96"
   },
   {
     "platform": "PS5",
@@ -1249,36 +1578,36 @@
     "platform": "PS5",
     "ppsa": "PPSA01540",
     "title": "Bugsnax",
-    "minFw": 5.16,
-    "fwDisplay": "05.16"
-  },
-  {
-    "platform": "PS5",
-    "ppsa": "PPSA01502",
-    "title": "Bugsnax",
-    "minFw": 5.16,
-    "fwDisplay": "05.16"
-  },
-  {
-    "platform": "PS5",
-    "ppsa": "PPSA01539",
-    "title": "Bugsnax",
-    "minFw": 5.16,
-    "fwDisplay": "05.16"
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
     "ppsa": "PPSA01503",
     "title": "Bugsnax",
-    "minFw": 5.16,
-    "fwDisplay": "05.16"
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01502",
+    "title": "Bugsnax",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01539",
+    "title": "Bugsnax",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
     "ppsa": "PPSA05496",
     "title": "Builder's Journey",
-    "minFw": 5.2,
-    "fwDisplay": "05.02"
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -1352,6 +1681,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA30582",
+    "title": "CATCH ME IF YOU CAN",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA18854",
     "title": "CHRISTMAS MASSACRE",
     "minFw": 8.0,
@@ -1373,14 +1709,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02189",
+    "ppsa": "PPSA01965",
     "title": "CRSED",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01965",
+    "ppsa": "PPSA02189",
     "title": "CRSED",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -1401,14 +1737,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01773",
+    "ppsa": "PPSA01911",
     "title": "Cactuar Summoning Materia",
     "minFw": 1.0,
     "fwDisplay": "01.00 ➔ 02.80"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01911",
+    "ppsa": "PPSA01773",
     "title": "Cactuar Summoning Materia",
     "minFw": 1.0,
     "fwDisplay": "01.00 ➔ 02.80"
@@ -1436,10 +1772,24 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01649",
+    "ppsa": "PPSA07951",
     "title": "Call of Duty®",
     "minFw": 1.0,
-    "fwDisplay": "01.00 ➔ 08.00"
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA27008",
+    "title": "Call of Duty® Black Ops 6",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA23013",
+    "title": "Call of Duty® Modern Warfare 2",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -1471,7 +1821,7 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01628",
+    "ppsa": "PPSA02050",
     "title": "Call of Duty®: Black Ops Cold War",
     "minFw": 1.0,
     "fwDisplay": "01.00 ➔ 04.00"
@@ -1485,7 +1835,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02050",
+    "ppsa": "PPSA02051",
+    "title": "Call of Duty®: Black Ops Cold War",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01628",
     "title": "Call of Duty®: Black Ops Cold War",
     "minFw": 1.0,
     "fwDisplay": "01.00 ➔ 04.00"
@@ -1499,13 +1856,6 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02051",
-    "title": "Call of Duty®: Black Ops Cold War",
-    "minFw": 1.0,
-    "fwDisplay": "01.00"
-  },
-  {
-    "platform": "PS5",
     "ppsa": "PPSA34502",
     "title": "Call of Duty®: Black Ops II",
     "minFw": 1.0,
@@ -1513,14 +1863,56 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01545",
+    "ppsa": "PPSA09263",
+    "title": "Call of Duty®: Modern Warfare II: BETA",
+    "minFw": 6.0,
+    "fwDisplay": "06.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA09262",
+    "title": "Call of Duty®: Modern Warfare II: BETA",
+    "minFw": 6.0,
+    "fwDisplay": "06.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA04348",
+    "title": "Call of Duty®: Vanguard",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 04.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01687",
+    "title": "Call of Duty®: Vanguard",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 04.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA04221",
+    "title": "Call of Duty®: Vanguard Public Beta",
+    "minFw": 3.33,
+    "fwDisplay": "03.33"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA04222",
+    "title": "Call of Duty®: Vanguard Public Beta",
+    "minFw": 3.33,
+    "fwDisplay": "03.33"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01546",
     "title": "Call of the Sea",
     "minFw": 3.16,
     "fwDisplay": "03.16"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01546",
+    "ppsa": "PPSA01545",
     "title": "Call of the Sea",
     "minFw": 3.16,
     "fwDisplay": "03.16"
@@ -1564,6 +1956,20 @@
     "platform": "PS5",
     "ppsa": "PPSA24779",
     "title": "Captain Blood",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA29787",
+    "title": "Captain Blood Demo",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA02401",
+    "title": "Car Mechanic Simulator 2021",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -1618,6 +2024,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA14691",
+    "title": "Celebrities Hacked",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA14154",
     "title": "Celebrities Hacked",
     "minFw": 1.0,
@@ -1625,8 +2038,8 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA14691",
-    "title": "Celebrities Hacked",
+    "ppsa": "PPSA02808",
+    "title": "Century : Age of Ashes",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -1646,10 +2059,24 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA04748",
+    "title": "Chernobylite",
+    "minFw": 5.0,
+    "fwDisplay": "05.00 ➔ 09.64"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA04747",
     "title": "Chernobylite",
     "minFw": 5.0,
     "fwDisplay": "05.00 ➔ 09.64"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01772",
+    "title": "Chicago Organ Grinder",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 02.48"
   },
   {
     "platform": "PS5",
@@ -1660,14 +2087,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02183",
+    "ppsa": "PPSA02184",
     "title": "Chivalry 2",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02184",
+    "ppsa": "PPSA02183",
     "title": "Chivalry 2",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -1702,10 +2129,24 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA01592",
+    "title": "Chorus",
+    "minFw": 6.2,
+    "fwDisplay": "06.02"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA01591",
     "title": "Chorus",
     "minFw": 6.2,
     "fwDisplay": "06.02"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA05796",
+    "title": "Chorus Demo",
+    "minFw": 4.8,
+    "fwDisplay": "04.80"
   },
   {
     "platform": "PS5",
@@ -1744,13 +2185,6 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA05057",
-    "title": "Clash : Artifacts of Chaos",
-    "minFw": 7.1,
-    "fwDisplay": "07.01"
-  },
-  {
-    "platform": "PS5",
     "ppsa": "PPSA05058",
     "title": "Clash : Artifacts of Chaos",
     "minFw": 7.1,
@@ -1758,10 +2192,31 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA05057",
+    "title": "Clash : Artifacts of Chaos",
+    "minFw": 7.1,
+    "fwDisplay": "07.01"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA09132",
+    "title": "Climate Station",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA02496",
     "title": "Cloudpunk",
     "minFw": 5.8,
     "fwDisplay": "05.80"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA08766",
+    "title": "Cocoon",
+    "minFw": 8.96,
+    "fwDisplay": "08.96"
   },
   {
     "platform": "PS5",
@@ -1793,7 +2248,7 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02277",
+    "ppsa": "PPSA02278",
     "title": "Concept Destruction",
     "minFw": 2.0,
     "fwDisplay": "02.00"
@@ -1807,7 +2262,7 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02278",
+    "ppsa": "PPSA02277",
     "title": "Concept Destruction",
     "minFw": 2.0,
     "fwDisplay": "02.00"
@@ -1828,6 +2283,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA15368",
+    "title": "Contra: Operation Galuga",
+    "minFw": 8.64,
+    "fwDisplay": "08.64 ➔ 09.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA15924",
     "title": "Contra: Operation Galuga Demo",
     "minFw": 8.96,
@@ -1836,6 +2298,13 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA03351",
+    "title": "Contraband Pack",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA03352",
     "title": "Contraband Pack",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -1905,7 +2374,7 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02432",
+    "ppsa": "PPSA02435",
     "title": "Crash Bandicoot 4: It's About Time",
     "minFw": 2.8,
     "fwDisplay": "02.80"
@@ -1919,14 +2388,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02436",
+    "ppsa": "PPSA02432",
     "title": "Crash Bandicoot 4: It's About Time",
     "minFw": 2.8,
     "fwDisplay": "02.80"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02435",
+    "ppsa": "PPSA02436",
     "title": "Crash Bandicoot 4: It's About Time",
     "minFw": 2.8,
     "fwDisplay": "02.80"
@@ -1941,6 +2410,13 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA06381",
+    "title": "Crime Boss: Rockay City",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA06382",
     "title": "Crime Boss: Rockay City",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -1996,6 +2472,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA24096",
+    "title": "Cronos: The New Dawn",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA03574",
     "title": "Cross the Moon",
     "minFw": 3.0,
@@ -2045,6 +2528,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA26189",
+    "title": "Crossy Road® Castle DEMO",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA19067",
     "title": "Crow Country",
     "minFw": 1.0,
@@ -2059,6 +2549,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA01942",
+    "title": "Crunchyroll",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA01926",
     "title": "Crunchyroll",
     "minFw": 1.0,
@@ -2066,10 +2563,10 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01942",
-    "title": "Crunchyroll",
+    "ppsa": "PPSA02308",
+    "title": "Crusader Kings III",
     "minFw": 1.0,
-    "fwDisplay": "01.00"
+    "fwDisplay": "01.00 ➔ 09.64"
   },
   {
     "platform": "PS5",
@@ -2087,6 +2584,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA24519",
+    "title": "Crystal of Atlan",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA06464",
     "title": "Cult Of The Lamb",
     "minFw": 1.0,
@@ -2098,6 +2602,20 @@
     "title": "Cuorefiero",
     "minFw": 9.32,
     "fwDisplay": "09.32 ➔ 09.96"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA06646",
+    "title": "Curator's Cut",
+    "minFw": 5.8,
+    "fwDisplay": "05.80 ➔ 07.32"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA06489",
+    "title": "Curator's Cut",
+    "minFw": 5.8,
+    "fwDisplay": "05.80 ➔ 06.80"
   },
   {
     "platform": "PS5",
@@ -2115,24 +2633,10 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA06646",
-    "title": "Curator's Cut",
-    "minFw": 5.8,
-    "fwDisplay": "05.80 ➔ 07.32"
-  },
-  {
-    "platform": "PS5",
     "ppsa": "PPSA02595",
     "title": "Curator's Cut",
     "minFw": 3.33,
     "fwDisplay": "03.33 ➔ 05.02"
-  },
-  {
-    "platform": "PS5",
-    "ppsa": "PPSA06489",
-    "title": "Curator's Cut",
-    "minFw": 5.8,
-    "fwDisplay": "05.80 ➔ 06.80"
   },
   {
     "platform": "PS5",
@@ -2164,6 +2668,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA08037",
+    "title": "Cuties Hacked",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA08034",
     "title": "Cuties Hacked",
     "minFw": 1.0,
@@ -2171,14 +2682,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA18503",
+    "ppsa": "PPSA18505",
     "title": "Cuties Hacked Premium Edition",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA18505",
+    "ppsa": "PPSA18503",
     "title": "Cuties Hacked Premium Edition",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -2206,14 +2717,21 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA03974",
+    "ppsa": "PPSA04029",
     "title": "Cyberpunk 2077",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA04029",
+    "ppsa": "PPSA04027",
+    "title": "Cyberpunk 2077",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA03974",
     "title": "Cyberpunk 2077",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -2241,14 +2759,21 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02080",
+    "ppsa": "PPSA19116",
+    "title": "DAVE THE DIVER",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 09.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA02078",
     "title": "DAZN",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02078",
+    "ppsa": "PPSA02080",
     "title": "DAZN",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -2276,15 +2801,15 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02015",
-    "title": "DEATH STRANDING 2: ON THE BEACH",
+    "ppsa": "PPSA18709",
+    "title": "DEATH NOTE Killer Within",
     "minFw": 1.0,
-    "fwDisplay": "01.00"
+    "fwDisplay": "01.00 ➔ 09.64"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01969",
-    "title": "DEATH STRANDING DIRECTOR'S CUT",
+    "ppsa": "PPSA02015",
+    "title": "DEATH STRANDING 2: ON THE BEACH",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -2294,6 +2819,27 @@
     "title": "DEATHLOOP",
     "minFw": 6.2,
     "fwDisplay": "06.02"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA03062",
+    "title": "DEATHLOOP",
+    "minFw": 6.2,
+    "fwDisplay": "06.02"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01670",
+    "title": "DEATHLOOP",
+    "minFw": 6.2,
+    "fwDisplay": "06.02"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA07061",
+    "title": "DEATHVERSE: LET IT DIE (Network Test)",
+    "minFw": 5.16,
+    "fwDisplay": "05.16"
   },
   {
     "platform": "PS5",
@@ -2318,14 +2864,21 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01982",
+    "ppsa": "PPSA21444",
+    "title": "DOOM + DOOM II",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01981",
     "title": "DOOM Eternal",
     "minFw": 3.16,
     "fwDisplay": "03.16 ➔ 09.96"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01981",
+    "ppsa": "PPSA01982",
     "title": "DOOM Eternal",
     "minFw": 3.16,
     "fwDisplay": "03.16 ➔ 09.96"
@@ -2353,17 +2906,24 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA09790",
+    "title": "DRAGON BALL FighterZ",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 08.96"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA09789",
+    "title": "DRAGON BALL FighterZ",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 08.96"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA14393",
     "title": "DRAGON BALL GEKISHIN SQUADRA",
     "minFw": 1.0,
     "fwDisplay": "01.00"
-  },
-  {
-    "platform": "PS5",
-    "ppsa": "PPSA08587",
-    "title": "DRAGON BALL XENOVERSE 2",
-    "minFw": 1.0,
-    "fwDisplay": "01.00 ➔ 09.00"
   },
   {
     "platform": "PS5",
@@ -2388,8 +2948,22 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA15210",
+    "title": "DRAGON BALL: Sparking! ZERO",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 09.96"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA02590",
     "title": "DREAMERS",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA09076",
+    "title": "DREDGE",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -2402,10 +2976,17 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA05134",
-    "title": "DYSMANTLE",
-    "minFw": 1.0,
-    "fwDisplay": "01.00"
+    "ppsa": "PPSA21182",
+    "title": "DREDGE: CHAPTER ONE",
+    "minFw": 8.96,
+    "fwDisplay": "08.96"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA21183",
+    "title": "DREDGE: CHAPTER ONE",
+    "minFw": 8.96,
+    "fwDisplay": "08.96"
   },
   {
     "platform": "PS5",
@@ -2416,8 +2997,15 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA14734",
-    "title": "Daft Punk - Get Lucky",
+    "ppsa": "PPSA05134",
+    "title": "DYSMANTLE",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA19961",
+    "title": "DanMachi BATTLE CHRONICLE",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -2444,8 +3032,22 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA23807",
+    "title": "Darksiders II Deathinitive Edition",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA28608",
     "title": "Darwin's Paradox",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA22788",
+    "title": "Date Everything",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -2486,10 +3088,24 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA05431",
+    "title": "Dauntless",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA09695",
     "title": "Daxter",
     "minFw": 9.64,
     "fwDisplay": "09.64"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA30824",
+    "title": "Day of the Shell",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -2500,8 +3116,22 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA03099",
+    "title": "Dead Island 2",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA03098",
     "title": "Dead Island 2",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA28064",
+    "title": "Dead Reset Demo",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -2577,13 +3207,6 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02967",
-    "title": "Deep Rock Galactic",
-    "minFw": 1.0,
-    "fwDisplay": "01.00"
-  },
-  {
-    "platform": "PS5",
     "ppsa": "PPSA02962",
     "title": "Deep Rock Galactic",
     "minFw": 1.0,
@@ -2591,10 +3214,10 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA04519",
-    "title": "Deliver Us Mars",
-    "minFw": 8.0,
-    "fwDisplay": "08.00"
+    "ppsa": "PPSA02967",
+    "title": "Deep Rock Galactic",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -2605,14 +3228,21 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA04138",
+    "ppsa": "PPSA04519",
+    "title": "Deliver Us Mars",
+    "minFw": 8.0,
+    "fwDisplay": "08.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA04137",
     "title": "Deliver Us The Moon",
     "minFw": 5.2,
     "fwDisplay": "05.02"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA04137",
+    "ppsa": "PPSA04138",
     "title": "Deliver Us The Moon",
     "minFw": 5.2,
     "fwDisplay": "05.02"
@@ -2640,10 +3270,31 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA10634",
+    "title": "Demeo",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA29601",
     "title": "Demo alpha di Nioh 3",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA03489",
+    "title": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles",
+    "minFw": 4.0,
+    "fwDisplay": "04.00 ➔ 07.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01341",
+    "title": "Demon's Souls",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 01.20"
   },
   {
     "platform": "PS5",
@@ -2696,10 +3347,17 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA05399",
+    "title": "Destroy All Humans! 2 - Reprobed",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA05398",
     "title": "Destroy All Humans! 2 - Reprobed",
-    "minFw": 7.64,
-    "fwDisplay": "07.64"
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -2717,14 +3375,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02714",
-    "title": "Destruction AllStars™",
+    "ppsa": "PPSA02630",
+    "title": "Destruction AllStars - New Progression",
     "minFw": 6.0,
     "fwDisplay": "06.00"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02630",
+    "ppsa": "PPSA02714",
     "title": "Destruction AllStars™",
     "minFw": 6.0,
     "fwDisplay": "06.00"
@@ -2735,6 +3393,20 @@
     "title": "Destruction AllStars™",
     "minFw": 6.0,
     "fwDisplay": "06.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA03774",
+    "title": "Detective Essentials Pack",
+    "minFw": 3.33,
+    "fwDisplay": "03.33 ➔ 04.80"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA03775",
+    "title": "Detective Essentials Pack",
+    "minFw": 3.33,
+    "fwDisplay": "03.33 ➔ 04.80"
   },
   {
     "platform": "PS5",
@@ -2766,6 +3438,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA01443",
+    "title": "Devil May Cry 5 Special Edition",
+    "minFw": 1.2,
+    "fwDisplay": "01.20 ➔ 05.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA01444",
     "title": "Devil May Cry 5 Special Edition",
     "minFw": 1.2,
@@ -2773,7 +3452,7 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02442",
+    "ppsa": "PPSA08595",
     "title": "Diablo IV",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -2784,6 +3463,13 @@
     "title": "Diablo IV",
     "minFw": 7.32,
     "fwDisplay": "07.32"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA02442",
+    "title": "Diablo IV",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -2801,6 +3487,27 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA04159",
+    "title": "Digital Downgrade Edition",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 09.32"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA04158",
+    "title": "Digital Downgrade Edition",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 09.32"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA07832",
+    "title": "Dino Crisis",
+    "minFw": 9.96,
+    "fwDisplay": "09.96"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA07831",
     "title": "Dino Crisis",
     "minFw": 9.96,
@@ -2815,8 +3522,8 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA03268",
-    "title": "Disco Elysium",
+    "ppsa": "PPSA16384",
+    "title": "Directive 8020",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -2824,6 +3531,20 @@
     "platform": "PS5",
     "ppsa": "PPSA03329",
     "title": "Disco Elysium",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA03268",
+    "title": "Disco Elysium",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA15657",
+    "title": "Disney Epic Mickey: Rebrushed",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -2843,8 +3564,8 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01604",
-    "title": "Disney+",
+    "ppsa": "PPSA09297",
+    "title": "Disney Speedstorm",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -2857,29 +3578,64 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA07449",
+    "title": "Disney+",
+    "minFw": 9.32,
+    "fwDisplay": "09.32"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01604",
+    "title": "Disney+",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA14381",
     "title": "Disney•Pixar Buzz Lightyear of Star Command",
-    "minFw": 7.96,
-    "fwDisplay": "07.96"
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
     "ppsa": "PPSA07371",
+    "title": "Disney•Pixar Toy Story 2: Buzz Lightyear to the Rescue!",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA07372",
     "title": "Disney•Pixar Toy Story 2: Buzz Lightyear to the Rescue!",
     "minFw": 9.32,
     "fwDisplay": "09.32"
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA07374",
+    "title": "Disney•Pixar Toy Story 3",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA07373",
     "title": "Disney•Pixar Toy Story 3",
-    "minFw": 9.32,
-    "fwDisplay": "09.32"
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
     "ppsa": "PPSA14378",
     "title": "Disney•Pixar Up",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA14383",
+    "title": "Disney•Pixar WALL-E",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -2913,14 +3669,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02069",
+    "ppsa": "PPSA02070",
     "title": "Don't Starve Together: Console Edition",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02070",
+    "ppsa": "PPSA02069",
     "title": "Don't Starve Together: Console Edition",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -2962,6 +3718,20 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA08586",
+    "title": "Dragon Ball DAIMA pack",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 09.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA08587",
+    "title": "Dragon Ball DAIMA pack",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 09.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA01492",
     "title": "Dragon Lord Pack",
     "minFw": 7.32,
@@ -2973,6 +3743,13 @@
     "title": "Dream of the Beast",
     "minFw": 6.8,
     "fwDisplay": "06.80 ➔ 08.32"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA24781",
+    "title": "Dreamcore",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -3040,20 +3817,41 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA02262",
-    "title": "Dying Light 2 - Halloween Clown",
+    "title": "Dying Light 2 - Chicken Bundle",
     "minFw": 1.0,
     "fwDisplay": "01.00 ➔ 07.64"
   },
   {
     "platform": "PS5",
     "ppsa": "PPSA02261",
-    "title": "Dying Light 2 Stay Human: Authority pack—part 1/3",
+    "title": "Dying Light 2: Stay Human",
     "minFw": 1.0,
     "fwDisplay": "01.00 ➔ 07.64"
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA24002",
+    "title": "Dying Light: The Beast Restored Land",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA13385",
+    "title": "EA SPORTS FC 24",
+    "minFw": 9.64,
+    "fwDisplay": "09.64"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA13393",
+    "title": "EA SPORTS FC 24",
+    "minFw": 9.64,
+    "fwDisplay": "09.64"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA13391",
     "title": "EA SPORTS FC 24",
     "minFw": 9.64,
     "fwDisplay": "09.64"
@@ -3067,14 +3865,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA13392",
+    "ppsa": "PPSA13390",
     "title": "EA SPORTS FC 24",
     "minFw": 9.64,
     "fwDisplay": "09.64"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA13385",
+    "ppsa": "PPSA13392",
     "title": "EA SPORTS FC 24",
     "minFw": 9.64,
     "fwDisplay": "09.64"
@@ -3088,6 +3886,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA22180",
+    "title": "EA SPORTS FC 25",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA27360",
     "title": "EA SPORTS FC 26",
     "minFw": 1.0,
@@ -3095,14 +3900,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA03540",
+    "ppsa": "PPSA03541",
     "title": "EA SPORTS™ UFC® 5",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA03541",
+    "ppsa": "PPSA03540",
     "title": "EA SPORTS™ UFC® 5",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -3116,8 +3921,22 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA06092",
+    "title": "EA SPORTS™ WRC",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA25380",
     "title": "ELDEN RING NIGHTREIGN",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA25970",
+    "title": "ELDEN RING NIGHTREIGN Network Test Ver.",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -3130,6 +3949,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA02665",
+    "title": "ENDLESS™ Dungeon",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA08876",
     "title": "ENDLESS™ Dungeon",
     "minFw": 1.0,
@@ -3138,7 +3964,7 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA01474",
-    "title": "ENTITLEMENT_PIXELIZER",
+    "title": "ENTITLEMENT_20_RARITANIUM",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -3155,6 +3981,20 @@
     "title": "Ed-0: Zombie Uprising",
     "minFw": 8.32,
     "fwDisplay": "08.32"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA21324",
+    "title": "Eden Genesis Demo",
+    "minFw": 9.96,
+    "fwDisplay": "09.96"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA21325",
+    "title": "Eden Genesis Demo",
+    "minFw": 9.96,
+    "fwDisplay": "09.96"
   },
   {
     "platform": "PS5",
@@ -3228,6 +4068,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA21456",
+    "title": "Empty Shell",
+    "minFw": 9.32,
+    "fwDisplay": "09.32"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA08511",
     "title": "Endling",
     "minFw": 6.2,
@@ -3263,6 +4110,20 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA19157",
+    "title": "Enotria: The Last Song",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA09662",
+    "title": "Epic Roller Coasters",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA08353",
     "title": "Era do Gelo Aventura Maluca do Scrat!",
     "minFw": 5.8,
@@ -3284,6 +4145,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA23300",
+    "title": "Escape the Backrooms",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA02182",
     "title": "Esquadrão Suicida: Mate a Liga da Justiça",
     "minFw": 1.0,
@@ -3298,17 +4166,17 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA06421",
+    "title": "Eternal Kingdom Battle Peak",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA15893",
     "title": "Eternights",
     "minFw": 7.97,
     "fwDisplay": "07.97"
-  },
-  {
-    "platform": "PS5",
-    "ppsa": "PPSA03523",
-    "title": "Evil Dead: The Game",
-    "minFw": 9.96,
-    "fwDisplay": "09.96"
   },
   {
     "platform": "PS5",
@@ -3319,7 +4187,21 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA03523",
+    "title": "Evil Dead: The Game",
+    "minFw": 9.96,
+    "fwDisplay": "09.96"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA04170",
+    "title": "Evil Genius 2",
+    "minFw": 3.33,
+    "fwDisplay": "03.33 ➔ 05.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA04169",
     "title": "Evil Genius 2",
     "minFw": 3.33,
     "fwDisplay": "03.33 ➔ 05.00"
@@ -3389,6 +4271,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA01623",
+    "title": "Exoprimal",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 09.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA10079",
     "title": "Exoprimal Open Beta Test",
     "minFw": 7.32,
@@ -3400,6 +4289,13 @@
     "title": "Exotica Pack",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA17422",
+    "title": "Expeditions: A Mudrunner Game",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 09.96"
   },
   {
     "platform": "PS5",
@@ -3431,13 +4327,6 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA09801",
-    "title": "F1® 23",
-    "minFw": 9.0,
-    "fwDisplay": "09.00"
-  },
-  {
-    "platform": "PS5",
     "ppsa": "PPSA09802",
     "title": "F1® 23",
     "minFw": 9.0,
@@ -3445,10 +4334,38 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA09801",
+    "title": "F1® 23",
+    "minFw": 9.0,
+    "fwDisplay": "09.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA24662",
+    "title": "F1® 25",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA15480",
+    "title": "F1® Manager 2023",
+    "minFw": 8.32,
+    "fwDisplay": "08.32"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA03766",
     "title": "FAR: Changing Tides",
     "minFw": 5.2,
     "fwDisplay": "05.02"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA35050",
+    "title": "FATAL FRAME II: Crimson Butterfly REMAKE DEMO",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -3467,6 +4384,13 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA01327",
+    "title": "FIFA 21",
+    "minFw": 3.33,
+    "fwDisplay": "03.33"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01431",
     "title": "FIFA 21",
     "minFw": 3.33,
     "fwDisplay": "03.33"
@@ -3494,14 +4418,7 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01431",
-    "title": "FIFA 21",
-    "minFw": 3.33,
-    "fwDisplay": "03.33"
-  },
-  {
-    "platform": "PS5",
-    "ppsa": "PPSA03177",
+    "ppsa": "PPSA03180",
     "title": "FIFA 22",
     "minFw": 5.8,
     "fwDisplay": "05.80"
@@ -3522,7 +4439,7 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA03180",
+    "ppsa": "PPSA03177",
     "title": "FIFA 22",
     "minFw": 5.8,
     "fwDisplay": "05.80"
@@ -3536,6 +4453,27 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA03178",
+    "title": "FIFA 22",
+    "minFw": 5.8,
+    "fwDisplay": "05.80"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA06277",
+    "title": "FIFA 23",
+    "minFw": 7.96,
+    "fwDisplay": "07.96"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA06275",
+    "title": "FIFA 23",
+    "minFw": 7.96,
+    "fwDisplay": "07.96"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA08666",
     "title": "FINAL FANTASY VII REBIRTH",
     "minFw": 1.0,
@@ -3543,14 +4481,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA18938",
+    "ppsa": "PPSA18937",
     "title": "FINAL FANTASY VII REBIRTH DEMO",
     "minFw": 8.96,
     "fwDisplay": "08.96"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA18937",
+    "ppsa": "PPSA18938",
     "title": "FINAL FANTASY VII REBIRTH DEMO",
     "minFw": 8.96,
     "fwDisplay": "08.96"
@@ -3592,6 +4530,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA08338",
+    "title": "FLY N' FRESH",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA03016",
     "title": "FLY N' FRESH",
     "minFw": 1.0,
@@ -3606,14 +4551,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA18731",
+    "ppsa": "PPSA18732",
     "title": "FOAMSTARS",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA18732",
+    "ppsa": "PPSA18731",
     "title": "FOAMSTARS",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -3627,10 +4572,24 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA17115",
+    "title": "FOD",
+    "minFw": 8.0,
+    "fwDisplay": "08.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA27993",
     "title": "FOMOGRAPHY",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA05699",
+    "title": "FORSPOKEN Demo",
+    "minFw": 7.32,
+    "fwDisplay": "07.32"
   },
   {
     "platform": "PS5",
@@ -3655,10 +4614,24 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA09017",
+    "title": "Fallout 4",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 08.96"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA09016",
     "title": "Fallout 4",
     "minFw": 1.0,
     "fwDisplay": "01.00 ➔ 08.96"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA30932",
+    "title": "Fallout 76",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -3676,6 +4649,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA01868",
+    "title": "Fandango",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA22142",
     "title": "Fantasy Beauties",
     "minFw": 1.0,
@@ -3687,6 +4667,13 @@
     "title": "Fantasy Beauties Premium Edition",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01870",
+    "title": "Far Cry® 6",
+    "minFw": 3.33,
+    "fwDisplay": "03.33 ➔ 06.80"
   },
   {
     "platform": "PS5",
@@ -3711,7 +4698,7 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02426",
+    "ppsa": "PPSA02385",
     "title": "Farming Simulator 22",
     "minFw": 3.33,
     "fwDisplay": "03.33 ➔ 09.32"
@@ -3729,6 +4716,13 @@
     "title": "Fashion Police Squad",
     "minFw": 6.8,
     "fwDisplay": "06.80"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA03778",
+    "title": "Fast & Furious: Spy Racers Rise of SH1FT3R",
+    "minFw": 4.8,
+    "fwDisplay": "04.80"
   },
   {
     "platform": "PS5",
@@ -3760,14 +4754,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02560",
+    "ppsa": "PPSA02561",
     "title": "First Class Trouble",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02561",
+    "ppsa": "PPSA02560",
     "title": "First Class Trouble",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -3781,10 +4775,31 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA18329",
+    "title": "Five Nights At Freddy's: Help Wanted",
+    "minFw": 8.32,
+    "fwDisplay": "08.32"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA18886",
     "title": "Five Nights at Freddy's: Help Wanted 2",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA18887",
+    "title": "Five Nights at Freddy's: Help Wanted 2",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA04677",
+    "title": "Five Nights at Freddy's: Security Breach",
+    "minFw": 9.64,
+    "fwDisplay": "09.64"
   },
   {
     "platform": "PS5",
@@ -3795,10 +4810,24 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA07382",
+    "title": "Flintlock: The Siege of Dawn",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA05626",
     "title": "Fobia - St. Dinfna Hotel",
     "minFw": 5.8,
     "fwDisplay": "05.80"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA15760",
+    "title": "Football Manager 2024 Console Edition",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 08.00"
   },
   {
     "platform": "PS5",
@@ -3830,7 +4859,21 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA03984",
+    "title": "Forspoken",
+    "minFw": 7.32,
+    "fwDisplay": "07.32"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA05701",
+    "title": "Forspoken Demo",
+    "minFw": 7.32,
+    "fwDisplay": "07.32"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA05700",
     "title": "Forspoken Demo",
     "minFw": 7.32,
     "fwDisplay": "07.32"
@@ -3844,13 +4887,6 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA03984",
-    "title": "Forspoken: In Tanta We Trust",
-    "minFw": 7.32,
-    "fwDisplay": "07.32"
-  },
-  {
-    "platform": "PS5",
     "ppsa": "PPSA01922",
     "title": "Fortnite",
     "minFw": 1.0,
@@ -3860,6 +4896,13 @@
     "platform": "PS5",
     "ppsa": "PPSA01923",
     "title": "Fortnite",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA38693",
+    "title": "Fortress Merge",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -3907,6 +4950,27 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA34248",
+    "title": "Front Mission 3: Remake Demo",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA30611",
+    "title": "Fuga : Melodies of Steel 3 - Demo",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA17954",
+    "title": "Fuga: Melodies of Steel 2 - Demo",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA01619",
     "title": "Fujin",
     "minFw": 1.2,
@@ -3942,10 +5006,24 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA26339",
+    "title": "GOALS",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA07715",
     "title": "GODS EATER BURST",
     "minFw": 8.64,
     "fwDisplay": "08.64"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA34412",
+    "title": "GRANBLUE FANTASY: Relink - Endless Ragnarok Demo",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -3974,20 +5052,6 @@
     "title": "GRIS",
     "minFw": 6.2,
     "fwDisplay": "06.02"
-  },
-  {
-    "platform": "PS5",
-    "ppsa": "PPSA03420",
-    "title": "GTAV Cross-Gen",
-    "minFw": 1.0,
-    "fwDisplay": "01.00"
-  },
-  {
-    "platform": "PS5",
-    "ppsa": "PPSA01721",
-    "title": "GTAV Cross-Gen",
-    "minFw": 1.0,
-    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -4068,38 +5132,38 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA03208",
+    "ppsa": "PPSA03210",
     "title": "Ghost of Tsushima",
-    "minFw": 9.64,
-    "fwDisplay": "09.64"
-  },
-  {
-    "platform": "PS5",
-    "ppsa": "PPSA02225",
-    "title": "Ghost of Tsushima",
-    "minFw": 9.64,
-    "fwDisplay": "09.64"
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
     "ppsa": "PPSA05030",
     "title": "Ghost of Tsushima",
-    "minFw": 9.64,
-    "fwDisplay": "09.64"
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA03210",
+    "ppsa": "PPSA03208",
     "title": "Ghost of Tsushima",
-    "minFw": 9.64,
-    "fwDisplay": "09.64"
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA02225",
+    "title": "Ghost of Tsushima",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
     "ppsa": "PPSA05031",
     "title": "Ghost of Tsushima",
-    "minFw": 9.64,
-    "fwDisplay": "09.64"
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -4124,14 +5188,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA03685",
+    "ppsa": "PPSA03682",
     "title": "Ghostrunner",
     "minFw": 3.33,
     "fwDisplay": "03.33 ➔ 04.80"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA03682",
+    "ppsa": "PPSA03685",
     "title": "Ghostrunner",
     "minFw": 3.33,
     "fwDisplay": "03.33 ➔ 04.80"
@@ -4149,6 +5213,20 @@
     "title": "Ghostrunner 2",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA15683",
+    "title": "Ghostrunner 2 Demo",
+    "minFw": 7.97,
+    "fwDisplay": "07.97"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA03397",
+    "title": "Ghostwire: Tokyo",
+    "minFw": 7.32,
+    "fwDisplay": "07.32"
   },
   {
     "platform": "PS5",
@@ -4173,6 +5251,20 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA34548",
+    "title": "Gitaroo-Man",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA05155",
+    "title": "Gleylancer",
+    "minFw": 3.33,
+    "fwDisplay": "03.33"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA08115",
     "title": "Gloomhaven",
     "minFw": 8.96,
@@ -4194,10 +5286,31 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA08330",
+    "title": "God of War Ragnarök",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA08332",
+    "title": "God of War Ragnarök",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA08334",
     "title": "God of War Ragnarök",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01349",
+    "title": "Godfall",
+    "minFw": 5.16,
+    "fwDisplay": "05.16"
   },
   {
     "platform": "PS5",
@@ -4215,10 +5328,24 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA05661",
+    "title": "Godfall: Challenger Edition",
+    "minFw": 5.16,
+    "fwDisplay": "05.16"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA18009",
     "title": "Gorilla Tag",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA07257",
+    "title": "Gotham Knights",
+    "minFw": 7.1,
+    "fwDisplay": "07.01"
   },
   {
     "platform": "PS5",
@@ -4250,6 +5377,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA03528",
+    "title": "Grand Theft Auto III – The Definitive Edition",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA03527",
     "title": "Grand Theft Auto III – The Definitive Edition",
     "minFw": 1.0,
@@ -4257,8 +5391,43 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA13438",
+    "title": "Grand Theft Auto III – The Definitive Edition",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01721",
+    "title": "Grand Theft Auto V",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA03420",
+    "title": "Grand Theft Auto V",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA03524",
     "title": "Grand Theft Auto: San Andreas – The Definitive Edition",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA03525",
+    "title": "Grand Theft Auto: San Andreas – The Definitive Edition",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA03531",
+    "title": "Grand Theft Auto: Vice City – The Definitive Edition",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -4320,7 +5489,28 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA16893",
+    "title": "Greyhill Incident",
+    "minFw": 7.97,
+    "fwDisplay": "07.97"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA13553",
+    "title": "Greyhill Incident",
+    "minFw": 7.64,
+    "fwDisplay": "07.64"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA15547",
+    "title": "Grounded",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA17008",
     "title": "Grounded",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -4390,6 +5580,27 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA17399",
+    "title": "HAWKED",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA17398",
+    "title": "HAWKED",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA07824",
+    "title": "HBO MAX",
+    "minFw": 9.0,
+    "fwDisplay": "09.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA14510",
     "title": "HBO Max",
     "minFw": 1.0,
@@ -4432,6 +5643,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA09285",
+    "title": "HOT WHEELS UNLEASHED™ 2 - Turbocharged",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA15191",
     "title": "HOT WHEELS UNLEASHED™ 2 - Turbocharged",
     "minFw": 1.0,
@@ -4439,8 +5657,22 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA03788",
+    "title": "HUMANITY",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA03771",
     "title": "HUMANITY",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA34638",
+    "title": "HYPERWIRED Demo",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -4462,6 +5694,27 @@
     "platform": "PS5",
     "ppsa": "PPSA21912",
     "title": "Hajwala 2",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA04987",
+    "title": "Halloween 2024 Seasonal Special",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA06653",
+    "title": "Hamster Playground",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA07300",
+    "title": "Hardspace: Shipbreaker",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -4544,8 +5797,8 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02422",
-    "title": "Hell Let Loose",
+    "ppsa": "PPSA09259",
+    "title": "Hell Is Us",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -4553,6 +5806,27 @@
     "platform": "PS5",
     "ppsa": "PPSA05035",
     "title": "Hell Let Loose",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA02421",
+    "title": "Hell Let Loose",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA02422",
+    "title": "Hell Let Loose",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA27581",
+    "title": "Hellblade: Senua’s Sacrifice",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -4569,6 +5843,13 @@
     "title": "Hellbreachers",
     "minFw": 2.8,
     "fwDisplay": "02.80"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA35154",
+    "title": "Hello Neighbor",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -4607,14 +5888,21 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA17169",
+    "ppsa": "PPSA14391",
+    "title": "Herc's Adventures",
+    "minFw": 9.96,
+    "fwDisplay": "09.96"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA17168",
     "title": "Hi-Fi RUSH",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA17168",
+    "ppsa": "PPSA17169",
     "title": "Hi-Fi RUSH",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -4635,10 +5923,31 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA15389",
+    "title": "High on Life",
+    "minFw": 8.0,
+    "fwDisplay": "08.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA15388",
     "title": "High on Life",
     "minFw": 8.0,
     "fwDisplay": "08.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA25022",
+    "title": "Highguard",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01603",
+    "title": "Hogwarts Legacy",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -4649,8 +5958,29 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA12544",
+    "title": "Hollow Knight: Silksong",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA34971",
+    "title": "Hollow Knight: Voidheart Edition",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA34970",
     "title": "Hollow Knight: Voidheart Edition",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA08459",
+    "title": "Honkai: Star Rail",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -4677,6 +6007,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA04073",
+    "title": "Horizon Forbidden West",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 07.01"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA04072",
     "title": "Horizon Forbidden West",
     "minFw": 1.0,
@@ -4691,13 +6028,6 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA04073",
-    "title": "Horizon Forbidden West",
-    "minFw": 1.0,
-    "fwDisplay": "01.00 ➔ 07.01"
-  },
-  {
-    "platform": "PS5",
     "ppsa": "PPSA24690",
     "title": "Horizon Zero Dawn™ Artbook",
     "minFw": 9.96,
@@ -4706,6 +6036,13 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA13428",
+    "title": "Horizon Zero Dawn™ Remastered",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA13427",
     "title": "Horizon Zero Dawn™ Remastered",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -4775,14 +6112,28 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02431",
-    "title": "Human Fall Flat",
+    "ppsa": "PPSA16605",
+    "title": "Hubris",
+    "minFw": 8.96,
+    "fwDisplay": "08.96"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01688",
+    "title": "Hulu",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
     "ppsa": "PPSA02429",
+    "title": "Human Fall Flat",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA02431",
     "title": "Human Fall Flat",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -4803,17 +6154,17 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA08035",
+    "title": "Hunter Voice: Kagami",
+    "minFw": 6.2,
+    "fwDisplay": "06.02 ➔ 07.97"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA02691",
     "title": "Hunter's Arena: Legends",
     "minFw": 4.81,
     "fwDisplay": "04.81"
-  },
-  {
-    "platform": "PS5",
-    "ppsa": "PPSA01899",
-    "title": "Hunting Simulator 2",
-    "minFw": 2.8,
-    "fwDisplay": "02.80"
   },
   {
     "platform": "PS5",
@@ -4824,7 +6175,21 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA01899",
+    "title": "Hunting Simulator 2",
+    "minFw": 2.8,
+    "fwDisplay": "02.80"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA02616",
+    "title": "I Am Dead",
+    "minFw": 3.32,
+    "fwDisplay": "03.32"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA02617",
     "title": "I Am Dead",
     "minFw": 3.32,
     "fwDisplay": "03.32"
@@ -4845,6 +6210,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA24850",
+    "title": "I'm in Love With Your Dead Grandmother 3: Online Battle Royale",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA06355",
     "title": "I.Q Intelligent Qube",
     "minFw": 1.0,
@@ -4854,6 +6226,13 @@
     "platform": "PS5",
     "ppsa": "PPSA23712",
     "title": "INAZUMA ELEVEN: Victory Road Version de démonstration \"Gravez la marque de l'Inazuma sur le monde entier !\"",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA26788",
+    "title": "INDIANA JONES AND THE GREAT CIRCLE™ ARTBOOK",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -4936,6 +6315,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA08237",
+    "title": "Immortals of Aveum",
+    "minFw": 9.32,
+    "fwDisplay": "09.32"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA02902",
     "title": "In rays of the Light",
     "minFw": 2.8,
@@ -4950,10 +6336,24 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA26786",
+    "title": "Indiana Jones and The Great Circle",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA14388",
     "title": "Indiana Jones and the Staff of Kings",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA16214",
+    "title": "Indika",
+    "minFw": 9.64,
+    "fwDisplay": "09.64"
   },
   {
     "platform": "PS5",
@@ -5013,15 +6413,29 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA03555",
-    "title": "Isonzo",
+    "ppsa": "PPSA09741",
+    "title": "Insurgency: Sandstorm",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02342",
-    "title": "It Takes Two",
+    "ppsa": "PPSA09742",
+    "title": "Insurgency: Sandstorm",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA18993",
+    "title": "Interaction Isn't Explicit, Op. 2 No. 1",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA03555",
+    "title": "Isonzo",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -5038,6 +6452,20 @@
     "title": "It Takes Two",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA02342",
+    "title": "It Takes Two",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01754",
+    "title": "JETT: The Far Shore + Given Time",
+    "minFw": 7.1,
+    "fwDisplay": "07.01"
   },
   {
     "platform": "PS5",
@@ -5111,10 +6539,31 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA04323",
+    "title": "JoJo's Bizarre Adventure: All-Star Battle R",
+    "minFw": 8.64,
+    "fwDisplay": "08.64"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA04220",
     "title": "JoJo's Bizarre Adventure: All-Star Battle R",
     "minFw": 8.64,
     "fwDisplay": "08.64"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA08778",
+    "title": "JoJo's Bizarre Adventure: All-Star Battle R Demo version",
+    "minFw": 5.8,
+    "fwDisplay": "05.80"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA02383",
+    "title": "Job Set",
+    "minFw": 2.8,
+    "fwDisplay": "02.80 ➔ 03.16"
   },
   {
     "platform": "PS5",
@@ -5125,7 +6574,28 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA10146",
+    "title": "Job Simulator",
+    "minFw": 7.1,
+    "fwDisplay": "07.01"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA08267",
+    "title": "John Carpenter's Toxic Commando",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA10021",
+    "title": "Journey to the Savage Planet",
+    "minFw": 6.8,
+    "fwDisplay": "06.80"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA10022",
     "title": "Journey to the Savage Planet",
     "minFw": 6.8,
     "fwDisplay": "06.80"
@@ -5174,7 +6644,28 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA10264",
+    "title": "Jusant",
+    "minFw": 9.32,
+    "fwDisplay": "09.32"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA07253",
+    "title": "Just Dance®",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA07252",
+    "title": "Just Dance®",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA07251",
     "title": "Just Dance®",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -5209,7 +6700,21 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA06678",
+    "title": "KLONOA Phantasy Reverie Series Demo",
+    "minFw": 5.2,
+    "fwDisplay": "05.02"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA01746",
+    "title": "Kena: Bridge of Spirits",
+    "minFw": 6.2,
+    "fwDisplay": "06.02"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01802",
     "title": "Kena: Bridge of Spirits",
     "minFw": 6.2,
     "fwDisplay": "06.02"
@@ -5244,6 +6749,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA09522",
+    "title": "Killer Frequency",
+    "minFw": 7.32,
+    "fwDisplay": "07.32"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA09523",
     "title": "Killer Frequency",
     "minFw": 7.32,
@@ -5272,7 +6784,21 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA11142",
+    "title": "Killzone: Liberation",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA28784",
+    "title": "Kingdom Come: Deliverance",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA28731",
     "title": "Kingdom Come: Deliverance",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -5328,6 +6854,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA32624",
+    "title": "Knowledge, or know Lady Demo",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA05383",
     "title": "Kona",
     "minFw": 4.3,
@@ -5367,6 +6900,13 @@
     "title": "Kurushi Final: Mental Blocks",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA08187",
+    "title": "LEGO® 2K Drive",
+    "minFw": 9.0,
+    "fwDisplay": "09.00"
   },
   {
     "platform": "PS5",
@@ -5440,13 +6980,6 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA06334",
-    "title": "Lake",
-    "minFw": 9.96,
-    "fwDisplay": "09.96"
-  },
-  {
-    "platform": "PS5",
     "ppsa": "PPSA06333",
     "title": "Lake",
     "minFw": 9.96,
@@ -5454,14 +6987,21 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02288",
+    "ppsa": "PPSA06334",
+    "title": "Lake",
+    "minFw": 9.96,
+    "fwDisplay": "09.96"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA02287",
     "title": "Last Stop",
     "minFw": 3.16,
     "fwDisplay": "03.16"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02287",
+    "ppsa": "PPSA02288",
     "title": "Last Stop",
     "minFw": 3.16,
     "fwDisplay": "03.16"
@@ -5475,6 +7015,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA04869",
+    "title": "Lawn Mowing Simulator",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA26226",
     "title": "Legacy of Kain: Defiance",
     "minFw": 1.0,
@@ -5484,6 +7031,20 @@
     "platform": "PS5",
     "ppsa": "PPSA18153",
     "title": "Legacy of Kain™ Soul Reaver 1&2 Remastered",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA10684",
+    "title": "Legendary Tales",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA39123",
+    "title": "Legendary Tales 2：大惨事",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -5524,17 +7085,17 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA10261",
+    "ppsa": "PPSA10621",
     "title": "Lies of P",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA15890",
-    "title": "Lies of P Demo",
-    "minFw": 7.32,
-    "fwDisplay": "07.32"
+    "ppsa": "PPSA10261",
+    "title": "Lies of P",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -5545,10 +7106,24 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02046",
-    "title": "Life is Strange: True Colors™",
-    "minFw": 3.33,
-    "fwDisplay": "03.33 ➔ 04.80"
+    "ppsa": "PPSA15446",
+    "title": "Lies of P Demo",
+    "minFw": 7.32,
+    "fwDisplay": "07.32"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA15890",
+    "title": "Lies of P Demo",
+    "minFw": 7.32,
+    "fwDisplay": "07.32"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA16105",
+    "title": "Life is Strange: Double Exposure",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -5556,6 +7131,20 @@
     "title": "Life is Strange: True Colors™",
     "minFw": 3.33,
     "fwDisplay": "03.33 ➔ 04.80"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA02046",
+    "title": "Life is Strange: True Colors™",
+    "minFw": 3.33,
+    "fwDisplay": "03.33 ➔ 04.80"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA16269",
+    "title": "Like a Dragon Gaiden: The Man Who Erased His Name",
+    "minFw": 7.97,
+    "fwDisplay": "07.97 ➔ 09.00"
   },
   {
     "platform": "PS5",
@@ -5636,6 +7225,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA05144",
+    "title": "Little Nightmares III",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA06791",
     "title": "LocoRoco Midnight Carnival",
     "minFw": 7.1,
@@ -5671,6 +7267,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA03641",
+    "title": "Lords of the Fallen",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA01694",
     "title": "Lost In Random™",
     "minFw": 3.33,
@@ -5678,22 +7281,22 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA03774",
-    "title": "Lost Judgment",
-    "minFw": 3.33,
-    "fwDisplay": "03.33 ➔ 04.80"
-  },
-  {
-    "platform": "PS5",
-    "ppsa": "PPSA03775",
-    "title": "Lost Judgment",
-    "minFw": 3.33,
-    "fwDisplay": "03.33 ➔ 04.80"
+    "ppsa": "PPSA38172",
+    "title": "Lost Lands X",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
     "ppsa": "PPSA19733",
     "title": "Lost Records: Bloom & Rage",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA26358",
+    "title": "Lost Soul Aside",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -5707,6 +7310,13 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA01859",
+    "title": "MAIDEN",
+    "minFw": 2.48,
+    "fwDisplay": "02.48"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01858",
     "title": "MAIDEN",
     "minFw": 2.48,
     "fwDisplay": "02.48"
@@ -5727,15 +7337,8 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01858",
-    "title": "MAIDEN",
-    "minFw": 2.48,
-    "fwDisplay": "02.48"
-  },
-  {
-    "platform": "PS5",
-    "ppsa": "PPSA21669",
-    "title": "MARVEL RIVALS - PlayStation Exclusive",
+    "ppsa": "PPSA11028",
+    "title": "MBC Shahid",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -5762,15 +7365,15 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA19050",
-    "title": "METAL SLUG ATTACK RELOADED",
+    "ppsa": "PPSA15304",
+    "title": "METAL GEAR SOLID Δ: SNAKE EATER",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA04987",
-    "title": "MIDGAR SPECIAL PACK",
+    "ppsa": "PPSA19050",
+    "title": "METAL SLUG ATTACK RELOADED",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -5790,6 +7393,20 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA30630",
+    "title": "MLB® The Show™ 26",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA02396",
+    "title": "MOBILE SUIT GUNDAM BATTLE OPERATION 2",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA02451",
     "title": "MOBILE SUIT GUNDAM BATTLE OPERATION 2",
     "minFw": 1.0,
@@ -5804,21 +7421,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02396",
-    "title": "MOBILE SUIT GUNDAM BATTLE OPERATION 2",
-    "minFw": 1.0,
-    "fwDisplay": "01.00"
-  },
-  {
-    "platform": "PS5",
-    "ppsa": "PPSA04268",
+    "ppsa": "PPSA04215",
     "title": "MOBILE SUIT GUNDAM BATTLE OPERATION Code Fairy",
     "minFw": 4.3,
     "fwDisplay": "04.03"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA04215",
+    "ppsa": "PPSA04268",
     "title": "MOBILE SUIT GUNDAM BATTLE OPERATION Code Fairy",
     "minFw": 4.3,
     "fwDisplay": "04.03"
@@ -5857,6 +7467,27 @@
     "title": "MOTOGP™21",
     "minFw": 6.0,
     "fwDisplay": "06.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA36684",
+    "title": "MOTORSLICE Demo",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA26578",
+    "title": "MOUSE: P.I. For Hire",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA35047",
+    "title": "MUBI",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -5937,6 +7568,20 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA14299",
+    "title": "Mafia: The Old Country",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA14251",
+    "title": "Mafia: The Old Country",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA02966",
     "title": "Maid of Sker",
     "minFw": 1.0,
@@ -5993,14 +7638,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01833",
+    "ppsa": "PPSA01832",
     "title": "Maquette",
     "minFw": 2.8,
     "fwDisplay": "02.80"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01832",
+    "ppsa": "PPSA01833",
     "title": "Maquette",
     "minFw": 2.8,
     "fwDisplay": "02.80"
@@ -6014,14 +7659,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01631",
-    "title": "Marvel's Avengers",
-    "minFw": 7.1,
-    "fwDisplay": "07.01"
+    "ppsa": "PPSA21669",
+    "title": "Marvel Rivals",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01633",
+    "ppsa": "PPSA01631",
     "title": "Marvel's Avengers",
     "minFw": 7.1,
     "fwDisplay": "07.01"
@@ -6035,10 +7680,24 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA01633",
+    "title": "Marvel's Avengers",
+    "minFw": 7.1,
+    "fwDisplay": "07.01"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA01634",
     "title": "Marvel's Avengers",
     "minFw": 7.1,
     "fwDisplay": "07.01"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01750",
+    "title": "Marvel's Guardians of the Galaxy",
+    "minFw": 3.33,
+    "fwDisplay": "03.33 ➔ 06.80"
   },
   {
     "platform": "PS5",
@@ -6049,8 +7708,29 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA03603",
+    "title": "Marvel's Midnight Suns",
+    "minFw": 7.32,
+    "fwDisplay": "07.32"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA18582",
+    "title": "Marvel's Spider-Man 2",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA08339",
     "title": "Marvel's Spider-Man 2",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01470",
+    "title": "Marvel's Spider-Man Remastered",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -6065,6 +7745,13 @@
     "platform": "PS5",
     "ppsa": "PPSA01467",
     "title": "Marvel's Spider-Man Remastered",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01461",
+    "title": "Marvel's Spider-Man: Miles Morales",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -6105,10 +7792,10 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01461",
-    "title": "Marvel's Spider-Man: Miles Morales",
-    "minFw": 1.0,
-    "fwDisplay": "01.00"
+    "ppsa": "PPSA24019",
+    "title": "Maze of Portals",
+    "minFw": 9.64,
+    "fwDisplay": "09.64"
   },
   {
     "platform": "PS5",
@@ -6142,6 +7829,20 @@
     "platform": "PS5",
     "ppsa": "PPSA07550",
     "title": "MediEvil: Resurrection",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA07551",
+    "title": "MediEvil: Resurrection",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA07933",
+    "title": "Medieval Dynasty",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -6184,15 +7885,15 @@
     "platform": "PS5",
     "ppsa": "PPSA01749",
     "title": "Metro Exodus",
-    "minFw": 2.8,
-    "fwDisplay": "02.80 ➔ 03.16"
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 02.80"
   },
   {
     "platform": "PS5",
     "ppsa": "PPSA02395",
     "title": "Metro Exodus",
-    "minFw": 2.8,
-    "fwDisplay": "02.80 ➔ 03.16"
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 02.80"
   },
   {
     "platform": "PS5",
@@ -6224,6 +7925,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA33863",
+    "title": "Miiridian Prime",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA03290",
     "title": "Mina & Michi",
     "minFw": 3.16,
@@ -6238,10 +7946,24 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA28209",
+    "title": "MindsEye",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA17221",
     "title": "Minecraft",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA05511",
+    "title": "Minecraft Legends",
+    "minFw": 8.32,
+    "fwDisplay": "08.32"
   },
   {
     "platform": "PS5",
@@ -6252,7 +7974,7 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA05511",
+    "ppsa": "PPSA05510",
     "title": "Minecraft Legends",
     "minFw": 8.32,
     "fwDisplay": "08.32"
@@ -6343,6 +8065,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA13296",
+    "title": "Monster Hunter Rise",
+    "minFw": 7.97,
+    "fwDisplay": "07.97"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA16160",
     "title": "Monster Jam™ Showdown",
     "minFw": 1.0,
@@ -6351,6 +8080,13 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA01902",
+    "title": "Monster Truck Championship",
+    "minFw": 2.48,
+    "fwDisplay": "02.48 ➔ 02.80"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01901",
     "title": "Monster Truck Championship",
     "minFw": 2.48,
     "fwDisplay": "02.48 ➔ 02.80"
@@ -6392,10 +8128,10 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02867",
-    "title": "Mortal Shell",
-    "minFw": 2.8,
-    "fwDisplay": "02.80 ➔ 04.00"
+    "ppsa": "PPSA16021",
+    "title": "Mortal Kombat™ 1 Beta",
+    "minFw": 7.96,
+    "fwDisplay": "07.96"
   },
   {
     "platform": "PS5",
@@ -6420,14 +8156,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA10683",
+    "ppsa": "PPSA10682",
     "title": "MotoGP™23",
     "minFw": 8.96,
     "fwDisplay": "08.96"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA10682",
+    "ppsa": "PPSA10683",
     "title": "MotoGP™23",
     "minFw": 8.96,
     "fwDisplay": "08.96"
@@ -6441,10 +8177,24 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA04135",
+    "title": "Mount & Blade II: Bannerlord",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA04136",
     "title": "Mount & Blade II: Bannerlord",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA12504",
+    "title": "Mount & Blade II: Bannerlord - Digital Companion",
+    "minFw": 6.2,
+    "fwDisplay": "06.02"
   },
   {
     "platform": "PS5",
@@ -6483,6 +8233,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA33224",
+    "title": "Murky Divers",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA03877",
     "title": "Music Racer Ultimate",
     "minFw": 3.33,
@@ -6504,6 +8261,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA03706",
+    "title": "My Friend Peppa Pig",
+    "minFw": 4.8,
+    "fwDisplay": "04.80"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA01659",
     "title": "My Videos",
     "minFw": 1.2,
@@ -6520,6 +8284,13 @@
     "platform": "PS5",
     "ppsa": "PPSA17923",
     "title": "Mystic Pillars - Remasterizada",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA15239",
+    "title": "NARAKA: BLADEPOINT",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -6553,10 +8324,24 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA15302",
+    "title": "NBA 2K24",
+    "minFw": 9.64,
+    "fwDisplay": "09.64"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA15301",
     "title": "NBA 2K24",
     "minFw": 9.64,
     "fwDisplay": "09.64"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA22121",
+    "title": "NBA 2K25",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -6574,6 +8359,20 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA10091",
+    "title": "NBA App",
+    "minFw": 9.0,
+    "fwDisplay": "09.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA11194",
+    "title": "NHL 24",
+    "minFw": 8.96,
+    "fwDisplay": "08.96"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA11193",
     "title": "NHL® 24",
     "minFw": 8.96,
@@ -6585,6 +8384,13 @@
     "title": "NHL™ 22",
     "minFw": 5.0,
     "fwDisplay": "05.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA08808",
+    "title": "NOW",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -6609,14 +8415,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01717",
+    "ppsa": "PPSA01716",
     "title": "Need for Speed™ Unbound",
     "minFw": 1.0,
     "fwDisplay": "01.00 ➔ 09.64"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01716",
+    "ppsa": "PPSA01717",
     "title": "Need for Speed™ Unbound",
     "minFw": 1.0,
     "fwDisplay": "01.00 ➔ 09.64"
@@ -6637,7 +8443,21 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA34531",
+    "title": "Neon Inferno Demo",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA09864",
+    "title": "Neon White",
+    "minFw": 8.0,
+    "fwDisplay": "08.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA09865",
     "title": "Neon White",
     "minFw": 8.0,
     "fwDisplay": "08.00"
@@ -6658,6 +8478,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA01616",
+    "title": "Netflix",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA01614",
     "title": "Netflix",
     "minFw": 1.0,
@@ -6666,13 +8493,6 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA01615",
-    "title": "Netflix",
-    "minFw": 1.0,
-    "fwDisplay": "01.00"
-  },
-  {
-    "platform": "PS5",
-    "ppsa": "PPSA01616",
     "title": "Netflix",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -6721,6 +8541,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA07460",
+    "title": "New World: Aeternum",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA04284",
     "title": "Nexomon",
     "minFw": 4.8,
@@ -6732,6 +8559,20 @@
     "title": "Nickelodeon All-Star Brawl",
     "minFw": 5.0,
     "fwDisplay": "05.00 ➔ 06.02"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA02280",
+    "title": "Nickelodeon All-Star Brawl",
+    "minFw": 5.0,
+    "fwDisplay": "05.00 ➔ 06.02"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA16745",
+    "title": "Nickelodeon All-Star Brawl 2",
+    "minFw": 8.0,
+    "fwDisplay": "08.00 ➔ 09.96"
   },
   {
     "platform": "PS5",
@@ -6763,14 +8604,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02489",
+    "ppsa": "PPSA02488",
     "title": "Nioh 2 Remastered",
     "minFw": 2.48,
     "fwDisplay": "02.48 ➔ 02.80"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02488",
+    "ppsa": "PPSA02489",
     "title": "Nioh 2 Remastered",
     "minFw": 2.48,
     "fwDisplay": "02.48 ➔ 02.80"
@@ -6868,14 +8709,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA03332",
+    "ppsa": "PPSA03333",
     "title": "Nobody Saves the World",
     "minFw": 5.8,
     "fwDisplay": "05.80 ➔ 06.02"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA03333",
+    "ppsa": "PPSA03332",
     "title": "Nobody Saves the World",
     "minFw": 5.8,
     "fwDisplay": "05.80 ➔ 06.02"
@@ -6917,14 +8758,42 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01778",
+    "ppsa": "PPSA04995",
+    "title": "ONE PIECE ODYSSEY",
+    "minFw": 6.0,
+    "fwDisplay": "06.00 ➔ 07.01"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA06198",
+    "title": "ONE PIECE ODYSSEY(Demo)",
+    "minFw": 6.2,
+    "fwDisplay": "06.02"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA06195",
+    "title": "ONE PIECE ODYSSEY(体験版)",
+    "minFw": 6.2,
+    "fwDisplay": "06.02"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA28098",
+    "title": "OSN+",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01779",
     "title": "OUTRIDERS",
     "minFw": 2.8,
     "fwDisplay": "02.80 ➔ 05.80"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01779",
+    "ppsa": "PPSA01778",
     "title": "OUTRIDERS",
     "minFw": 2.8,
     "fwDisplay": "02.80 ➔ 05.80"
@@ -6980,14 +8849,21 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02118",
+    "ppsa": "PPSA17090",
+    "title": "Oaken",
+    "minFw": 7.32,
+    "fwDisplay": "07.32"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA02117",
     "title": "Observer: System Redux",
     "minFw": 4.8,
     "fwDisplay": "04.80"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02117",
+    "ppsa": "PPSA02118",
     "title": "Observer: System Redux",
     "minFw": 4.8,
     "fwDisplay": "04.80"
@@ -7008,14 +8884,21 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02259",
-    "title": "Oddworld: Soulstorm",
+    "ppsa": "PPSA07920",
+    "title": "Oddworld: Abe's Oddysee",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01590",
+    "title": "Oddworld: Soulstorm Enhanced Edition",
     "minFw": 4.8,
     "fwDisplay": "04.80"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01590",
+    "ppsa": "PPSA02259",
     "title": "Oddworld: Soulstorm Enhanced Edition",
     "minFw": 4.8,
     "fwDisplay": "04.80"
@@ -7029,14 +8912,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02304",
+    "ppsa": "PPSA02327",
     "title": "OlliOlli World",
     "minFw": 1.0,
     "fwDisplay": "01.00 ➔ 05.80"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02327",
+    "ppsa": "PPSA02304",
     "title": "OlliOlli World",
     "minFw": 1.0,
     "fwDisplay": "01.00 ➔ 05.80"
@@ -7204,6 +9087,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA08102",
+    "title": "Outer Wilds",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 05.80"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA08101",
     "title": "Outer Wilds",
     "minFw": 1.0,
@@ -7281,7 +9171,21 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA08025",
+    "title": "PAW Patrol The Movie - Adventure City Calls",
+    "minFw": 5.16,
+    "fwDisplay": "05.16"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA14410",
+    "title": "PAYDAY 3",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA14411",
     "title": "PAYDAY 3",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -7303,6 +9207,13 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA04390",
+    "title": "PGA TOUR® 2K23",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA04426",
     "title": "PGA TOUR® 2K23",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -7337,6 +9248,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA31656",
+    "title": "POOLS Demo",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA06656",
     "title": "POST VOID",
     "minFw": 7.32,
@@ -7351,10 +9269,17 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA05831",
-    "title": "PSPO UTV",
+    "ppsa": "PPSA33065",
+    "title": "PRAGMATA SKETCHBOOK",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA10278",
+    "title": "PROJECT ZERO: Mask of the Lunar Eclipse",
+    "minFw": 6.8,
+    "fwDisplay": "06.80 ➔ 07.01"
   },
   {
     "platform": "PS5",
@@ -7367,6 +9292,13 @@
     "platform": "PS5",
     "ppsa": "PPSA27367",
     "title": "PUBG: BATTLEGROUNDS",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA17476",
+    "title": "Pacific Drive",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -7456,6 +9388,20 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA08255",
+    "title": "Pavlov",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA08027",
+    "title": "Paw Patrol: Mighty Pups Save Adventure Bay!",
+    "minFw": 5.16,
+    "fwDisplay": "05.16"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA08026",
     "title": "Paw Patrol: Mighty Pups Save Adventure Bay!",
     "minFw": 5.16,
@@ -7467,6 +9413,13 @@
     "title": "PeacockTV",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA15546",
+    "title": "Pentiment",
+    "minFw": 8.96,
+    "fwDisplay": "08.96"
   },
   {
     "platform": "PS5",
@@ -7505,6 +9458,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA26643",
+    "title": "Phantom Brave: The Lost Hero Demo",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA20520",
     "title": "Phantom Fury",
     "minFw": 9.32,
@@ -7526,6 +9486,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA36466",
+    "title": "Piece Out : Chess Mate",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA30060",
     "title": "Piece Out: Avatarland",
     "minFw": 1.0,
@@ -7534,6 +9501,13 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA08755",
+    "title": "Pinball FX",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 09.96"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA08758",
     "title": "Pinball FX",
     "minFw": 1.0,
     "fwDisplay": "01.00 ➔ 09.96"
@@ -7568,6 +9542,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA15347",
+    "title": "Pizza Possum",
+    "minFw": 8.0,
+    "fwDisplay": "08.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA02766",
     "title": "Plague Hunters",
     "minFw": 1.0,
@@ -7575,14 +9556,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01736",
+    "ppsa": "PPSA01735",
     "title": "Planet Coaster",
     "minFw": 7.97,
     "fwDisplay": "07.97"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01735",
+    "ppsa": "PPSA01736",
     "title": "Planet Coaster",
     "minFw": 7.97,
     "fwDisplay": "07.97"
@@ -7597,6 +9578,13 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA18027",
+    "title": "Planet Zoo",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA18026",
     "title": "Planet Zoo",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -7621,6 +9609,13 @@
     "title": "Please Fix The Road",
     "minFw": 8.64,
     "fwDisplay": "08.64"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01936",
+    "title": "Plex",
+    "minFw": 9.96,
+    "fwDisplay": "09.96"
   },
   {
     "platform": "PS5",
@@ -7659,7 +9654,21 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA05831",
+    "title": "Police Simulator: Patrol Officers",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA18454",
+    "title": "Poppy Playtime: Chapter 1",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA20591",
     "title": "Poppy Playtime: Chapter 1",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -7701,7 +9710,7 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02081",
+    "ppsa": "PPSA02082",
     "title": "Prime Video",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -7715,10 +9724,17 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02082",
+    "ppsa": "PPSA02081",
     "title": "Prime Video",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA10528",
+    "title": "Prince of Persia: The Lost Crown",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 09.96"
   },
   {
     "platform": "PS5",
@@ -7751,6 +9767,13 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA08696",
+    "title": "Pursuit Force: Extreme Justice",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA08697",
     "title": "Pursuit Force: Extreme Justice",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -7799,6 +9822,20 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA29318",
+    "title": "Puzzle Quest: Immortal Edition",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01880",
+    "title": "Quake",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA01881",
     "title": "Quake",
     "minFw": 1.0,
@@ -7807,6 +9844,13 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA09478",
+    "title": "Quake II",
+    "minFw": 8.0,
+    "fwDisplay": "08.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA09477",
     "title": "Quake II",
     "minFw": 8.0,
     "fwDisplay": "08.00"
@@ -7824,6 +9868,13 @@
     "title": "R4: Ridge Racer Type 4",
     "minFw": 6.8,
     "fwDisplay": "06.80"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA23372",
+    "title": "REANIMAL",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -7869,10 +9920,38 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA04405",
+    "title": "RESIDENT EVIL 7 biohazard Gold Edition",
+    "minFw": 7.1,
+    "fwDisplay": "07.01"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA31246",
+    "title": "RESIDENT EVIL requiem",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA30803",
     "title": "RESIDENT EVIL requiem",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA24036",
+    "title": "REYNATIS DEMO VERSION",
+    "minFw": 9.96,
+    "fwDisplay": "09.96"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01599",
+    "title": "RIDE 4",
+    "minFw": 7.1,
+    "fwDisplay": "07.01"
   },
   {
     "platform": "PS5",
@@ -7884,13 +9963,6 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA02583",
-    "title": "RIDE 4",
-    "minFw": 7.1,
-    "fwDisplay": "07.01"
-  },
-  {
-    "platform": "PS5",
-    "ppsa": "PPSA01599",
     "title": "RIDE 4",
     "minFw": 7.1,
     "fwDisplay": "07.01"
@@ -7939,6 +10011,20 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA02867",
+    "title": "ROTTING CHRIST PACK",
+    "minFw": 2.8,
+    "fwDisplay": "02.80 ➔ 04.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA22984",
+    "title": "RPG MAKER WITH PLAYER",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA03723",
     "title": "Rabisco+",
     "minFw": 2.8,
@@ -7950,6 +10036,13 @@
     "title": "Rabisco+",
     "minFw": 2.8,
     "fwDisplay": "02.80"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA23852",
+    "title": "Rad TV for PS5",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -8024,20 +10117,20 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA18605",
-    "title": "Ready or Not: Mission Pass",
-    "minFw": 1.0,
-    "fwDisplay": "01.00"
-  },
-  {
-    "platform": "PS5",
-    "ppsa": "PPSA05533",
-    "title": "Rec Room",
+    "title": "Ready or Not",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
     "ppsa": "PPSA05532",
+    "title": "Rec Room",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA05533",
     "title": "Rec Room",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -8051,6 +10144,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA05347",
+    "title": "Record of Lodoss War -Deedlit in Wonder Labyrinth-",
+    "minFw": 4.8,
+    "fwDisplay": "04.80"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA05522",
     "title": "Red Bull TV",
     "minFw": 9.96,
@@ -8058,7 +10158,28 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA05523",
+    "title": "Red Bull TV",
+    "minFw": 9.96,
+    "fwDisplay": "09.96"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA30529",
+    "title": "Red Dead Redemption",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA30528",
+    "title": "Red Dead Redemption",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA30523",
     "title": "Red Dead Redemption",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -8081,6 +10202,13 @@
     "platform": "PS5",
     "ppsa": "PPSA23770",
     "title": "Rematch",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA06694",
+    "title": "Remnant 2",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -8121,14 +10249,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA07411",
+    "ppsa": "PPSA07412",
     "title": "Resident Evil 4",
     "minFw": 1.0,
     "fwDisplay": "01.00 ➔ 08.32"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA07412",
+    "ppsa": "PPSA07411",
     "title": "Resident Evil 4",
     "minFw": 1.0,
     "fwDisplay": "01.00 ➔ 08.32"
@@ -8163,10 +10291,24 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA03152",
+    "title": "Resident Evil Village Gameplay Demo",
+    "minFw": 2.8,
+    "fwDisplay": "02.80"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA03153",
     "title": "Resident Evil Village Gameplay Demo",
     "minFw": 2.8,
     "fwDisplay": "02.80"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA08816",
+    "title": "Resident Evil Village Gold Edition Gameplay Demo",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -8177,8 +10319,8 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA08816",
-    "title": "Resident Evil Village Gold Edition Gameplay Demo",
+    "ppsa": "PPSA07812",
+    "title": "Resident Evil: Director's Cut",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -8198,6 +10340,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA10123",
+    "title": "Return To Monkey Island",
+    "minFw": 6.2,
+    "fwDisplay": "06.02"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA10122",
     "title": "Return To Monkey Island",
     "minFw": 6.2,
@@ -8209,6 +10358,13 @@
     "title": "Returnal",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA07696",
+    "title": "Ridge Racer 2",
+    "minFw": 6.2,
+    "fwDisplay": "06.02"
   },
   {
     "platform": "PS5",
@@ -8254,6 +10410,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA04539",
+    "title": "Rise of the Ronin",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA06516",
     "title": "Risk of Rain 2",
     "minFw": 1.0,
@@ -8268,14 +10431,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA05592",
+    "ppsa": "PPSA05593",
     "title": "Road 96",
     "minFw": 4.8,
     "fwDisplay": "04.80"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA05593",
+    "ppsa": "PPSA05592",
     "title": "Road 96",
     "minFw": 4.8,
     "fwDisplay": "04.80"
@@ -8310,6 +10473,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA16624",
+    "title": "RoboCop - Digital Artbook",
+    "minFw": 8.0,
+    "fwDisplay": "08.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA23719",
     "title": "Robobeat",
     "minFw": 1.0,
@@ -8317,8 +10487,22 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA05059",
+    "title": "Robocop: Rogue City",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA05060",
     "title": "Robocop: Rogue City",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA02056",
+    "title": "Rocksmith™+",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -8332,7 +10516,7 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA02091",
-    "title": "Rogue Company",
+    "title": "Rogue Company: Season Two PlayStation Plus Pack",
     "minFw": 8.96,
     "fwDisplay": "08.96"
   },
@@ -8422,6 +10606,20 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA03891",
+    "title": "Rumbleverse™",
+    "minFw": 6.8,
+    "fwDisplay": "06.80"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA34114",
+    "title": "RuneScape: Dragonwilds",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA24616",
     "title": "Rust Console Edition PS5 - Wallpaper Starter Pack",
     "minFw": 1.0,
@@ -8457,14 +10655,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA21733",
+    "ppsa": "PPSA24601",
     "title": "S.T.A.L.K.E.R.: Clear Sky",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA24601",
+    "ppsa": "PPSA21733",
     "title": "S.T.A.L.K.E.R.: Clear Sky",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -8482,6 +10680,13 @@
     "title": "S.T.A.L.K.E.R.: Shadow of Chornobyl",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA08574",
+    "title": "SAND LAND",
+    "minFw": 8.64,
+    "fwDisplay": "08.64 ➔ 09.64"
   },
   {
     "platform": "PS5",
@@ -8541,6 +10746,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA05698",
+    "title": "SD GUNDAM BATTLE ALLIANCE Demo Version",
+    "minFw": 5.8,
+    "fwDisplay": "05.80"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA08710",
     "title": "SILENT HILL 2",
     "minFw": 1.0,
@@ -8548,7 +10760,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA04877",
+    "ppsa": "PPSA08709",
+    "title": "SILENT HILL 2",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA04690",
     "title": "SILENT HILL: The Short Message",
     "minFw": 8.32,
     "fwDisplay": "08.32"
@@ -8562,7 +10781,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02202",
+    "ppsa": "PPSA04877",
+    "title": "SILENT HILL: The Short Message",
+    "minFw": 8.32,
+    "fwDisplay": "08.32"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA02201",
     "title": "SKULL AND BONES™",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -8590,10 +10816,31 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA06889",
+    "title": "SONIC SUPERSTARS",
+    "minFw": 8.0,
+    "fwDisplay": "08.00 ➔ 08.64"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA17597",
+    "title": "SONIC X SHADOW GENERATIONS",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 09.64"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA07240",
     "title": "SPIDERHECK",
     "minFw": 6.2,
     "fwDisplay": "06.02 ➔ 08.96"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA20608",
+    "title": "SPLITGATE: Arena Reloaded",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -8632,6 +10879,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA07784",
+    "title": "STAR WARS Jedi: Survivor™",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA07783",
     "title": "STAR WARS Jedi: Survivor™",
     "minFw": 1.0,
@@ -8655,26 +10909,26 @@
     "platform": "PS5",
     "ppsa": "PPSA07336",
     "title": "STAR WARS™ Episode I - The Phantom Menace",
-    "minFw": 8.0,
-    "fwDisplay": "08.00"
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
     "ppsa": "PPSA07366",
     "title": "STAR WARS™ Rebel Assault II - The Hidden Empire",
-    "minFw": 9.0,
-    "fwDisplay": "09.00"
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA16943",
+    "ppsa": "PPSA16941",
     "title": "STAR WARS™: Battlefront Classic Collection",
     "minFw": 9.32,
     "fwDisplay": "09.32"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA16941",
+    "ppsa": "PPSA16943",
     "title": "STAR WARS™: Battlefront Classic Collection",
     "minFw": 9.32,
     "fwDisplay": "09.32"
@@ -8744,10 +10998,24 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA06568",
+    "title": "SWORD ART ONLINE Fractured Daydream",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 09.96"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA06959",
     "title": "SWORD ART ONLINE Last Recollection",
     "minFw": 7.97,
     "fwDisplay": "07.97 ➔ 09.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA07140",
+    "title": "SYNDUALITY Echo of Ada",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -8762,6 +11030,13 @@
     "title": "Sabertooth livery",
     "minFw": 1.0,
     "fwDisplay": "01.00 ➔ 09.96"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01570",
+    "title": "Sable",
+    "minFw": 6.2,
+    "fwDisplay": "06.02"
   },
   {
     "platform": "PS5",
@@ -8786,13 +11061,6 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01288",
-    "title": "Sackboy T-Shirt",
-    "minFw": 7.32,
-    "fwDisplay": "07.32"
-  },
-  {
-    "platform": "PS5",
     "ppsa": "PPSA01292",
     "title": "Sackboy™: A Big Adventure",
     "minFw": 7.32,
@@ -8802,6 +11070,13 @@
     "platform": "PS5",
     "ppsa": "PPSA01291",
     "title": "Sackboy™: A Big Adventure",
+    "minFw": 7.32,
+    "fwDisplay": "07.32"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01288",
+    "title": "Sackboy™: Una grande avventura",
     "minFw": 7.32,
     "fwDisplay": "07.32"
   },
@@ -8818,6 +11093,13 @@
     "title": "Saints Row",
     "minFw": 5.8,
     "fwDisplay": "05.80 ➔ 08.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA08277",
+    "title": "Saints Row",
+    "minFw": 7.97,
+    "fwDisplay": "07.97"
   },
   {
     "platform": "PS5",
@@ -8891,14 +11173,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA04293",
+    "ppsa": "PPSA07833",
     "title": "Salt and Sacrifice",
     "minFw": 8.32,
     "fwDisplay": "08.32"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA07833",
+    "ppsa": "PPSA04293",
     "title": "Salt and Sacrifice",
     "minFw": 8.32,
     "fwDisplay": "08.32"
@@ -8940,6 +11222,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA15426",
+    "title": "Sea of Stars Demo",
+    "minFw": 7.64,
+    "fwDisplay": "07.64"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA02856",
     "title": "Season",
     "minFw": 7.0,
@@ -8961,14 +11250,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA03752",
+    "ppsa": "PPSA03751",
     "title": "Serious Sam 4",
     "minFw": 4.3,
     "fwDisplay": "04.03"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA03751",
+    "ppsa": "PPSA03752",
     "title": "Serious Sam 4",
     "minFw": 4.3,
     "fwDisplay": "04.03"
@@ -8979,6 +11268,13 @@
     "title": "Serious Sam: Siberian Mayhem",
     "minFw": 9.0,
     "fwDisplay": "09.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA06510",
+    "title": "Session: Skate Sim",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -8996,13 +11292,6 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA04120",
-    "title": "Shadowrun Returns",
-    "minFw": 6.0,
-    "fwDisplay": "06.00"
-  },
-  {
-    "platform": "PS5",
     "ppsa": "PPSA04121",
     "title": "Shadowrun Returns",
     "minFw": 6.0,
@@ -9010,14 +11299,21 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA04110",
-    "title": "Shadowrun: Dragonfall - Director's Cut",
+    "ppsa": "PPSA04120",
+    "title": "Shadowrun Returns",
     "minFw": 6.0,
     "fwDisplay": "06.00"
   },
   {
     "platform": "PS5",
     "ppsa": "PPSA04111",
+    "title": "Shadowrun: Dragonfall - Director's Cut",
+    "minFw": 6.0,
+    "fwDisplay": "06.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA04110",
     "title": "Shadowrun: Dragonfall - Director's Cut",
     "minFw": 6.0,
     "fwDisplay": "06.00"
@@ -9060,6 +11356,13 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA08202",
+    "title": "Shantae",
+    "minFw": 7.64,
+    "fwDisplay": "07.64"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA08203",
     "title": "Shantae",
     "minFw": 7.64,
     "fwDisplay": "07.64"
@@ -9126,6 +11429,13 @@
     "title": "Showtime Anytime",
     "minFw": 6.2,
     "fwDisplay": "06.02"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA37618",
+    "title": "Shujinkou Manga Reader",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -9199,6 +11509,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA02202",
+    "title": "Skull and Bones - Bloody Bones' Legacy",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA23535",
     "title": "SkyGunner",
     "minFw": 9.96,
@@ -9220,17 +11537,17 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA03747",
+    "ppsa": "PPSA03746",
     "title": "Skyrim",
-    "minFw": 8.64,
-    "fwDisplay": "08.64"
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA03746",
+    "ppsa": "PPSA03747",
     "title": "Skyrim",
-    "minFw": 8.64,
-    "fwDisplay": "08.64"
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -9256,6 +11573,13 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA20152",
+    "title": "Slime Rancher 2",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA20153",
     "title": "Slime Rancher 2",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -9297,6 +11621,20 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA04444",
+    "title": "Sniper Elite 5",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 07.64"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA17232",
+    "title": "Sniper Elite: Resistance",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA03131",
     "title": "Sniper Ghost Warrior Contracts 2",
     "minFw": 3.33,
@@ -9315,6 +11653,13 @@
     "title": "SnowRunner",
     "minFw": 1.0,
     "fwDisplay": "01.00 ➔ 09.96"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA15759",
+    "title": "Somerville",
+    "minFw": 9.96,
+    "fwDisplay": "09.96"
   },
   {
     "platform": "PS5",
@@ -9451,17 +11796,31 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA08260",
+    "title": "Star Wars Outlaws",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA08261",
+    "title": "Star Wars Outlaws",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA06882",
+    "title": "Star Wars: Tales from the Galaxy's Edge - Enhanced Edition",
+    "minFw": 6.2,
+    "fwDisplay": "06.02"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA06484",
     "title": "SteamWorld Build",
     "minFw": 9.96,
     "fwDisplay": "09.96"
-  },
-  {
-    "platform": "PS5",
-    "ppsa": "PPSA05064",
-    "title": "Steelrising",
-    "minFw": 6.2,
-    "fwDisplay": "06.02"
   },
   {
     "platform": "PS5",
@@ -9472,7 +11831,21 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA05064",
+    "title": "Steelrising",
+    "minFw": 6.2,
+    "fwDisplay": "06.02"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA13196",
+    "title": "Stellar Blade",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA13197",
     "title": "Stellar Blade",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -9507,6 +11880,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA19037",
+    "title": "Stories from Sol: The Gun-Dog Demo",
+    "minFw": 9.96,
+    "fwDisplay": "09.96"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA13572",
     "title": "Stranded: Alien Dawn",
     "minFw": 1.0,
@@ -9515,6 +11895,13 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA02100",
+    "title": "Stray",
+    "minFw": 7.64,
+    "fwDisplay": "07.64"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA02101",
     "title": "Stray",
     "minFw": 7.64,
     "fwDisplay": "07.64"
@@ -9535,10 +11922,24 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA02633",
+    "title": "Street Fighter 6",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 09.32"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA07186",
     "title": "Street Fighter 6 Demo",
     "minFw": 7.1,
     "fwDisplay": "07.01"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA14203",
+    "title": "Strike Force 2 - Terrorist Hunt",
+    "minFw": 6.8,
+    "fwDisplay": "06.80"
   },
   {
     "platform": "PS5",
@@ -9549,10 +11950,10 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA14203",
-    "title": "Strike Force 2 - Terrorist Hunt",
-    "minFw": 6.8,
-    "fwDisplay": "06.80"
+    "ppsa": "PPSA12237",
+    "title": "Stroke The Dik-Dik",
+    "minFw": 6.0,
+    "fwDisplay": "06.00"
   },
   {
     "platform": "PS5",
@@ -9593,6 +11994,13 @@
     "platform": "PS5",
     "ppsa": "PPSA02457",
     "title": "Subnautica Below Zero",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA03913",
+    "title": "Suicide Squad: Kill the Justice League",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -9654,6 +12062,34 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA06085",
+    "title": "Superliminal",
+    "minFw": 6.2,
+    "fwDisplay": "06.02"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA25344",
+    "title": "Sword Of The Sea",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA06986",
+    "title": "Swordsman VR",
+    "minFw": 8.96,
+    "fwDisplay": "08.96"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA02776",
+    "title": "Syberia - The World Before",
+    "minFw": 6.2,
+    "fwDisplay": "06.02"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA02777",
     "title": "Syberia - The World Before",
     "minFw": 6.2,
@@ -9668,8 +12104,29 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA12768",
+    "title": "Syberia - The World Before - Demo",
+    "minFw": 7.1,
+    "fwDisplay": "07.01"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA06322",
     "title": "Syphon Filter",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA06323",
+    "title": "Syphon Filter",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA06696",
+    "title": "Syphon Filter 2",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -9682,10 +12139,24 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA09694",
+    "title": "Syphon Filter 3",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA09693",
     "title": "Syphon Filter 3",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA06786",
+    "title": "Syphon Filter: Dark Mirror",
+    "minFw": 9.0,
+    "fwDisplay": "09.00"
   },
   {
     "platform": "PS5",
@@ -9697,6 +12168,13 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA06782",
+    "title": "Syphon Filter: Logan's Shadow",
+    "minFw": 9.0,
+    "fwDisplay": "09.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA06783",
     "title": "Syphon Filter: Logan's Shadow",
     "minFw": 9.0,
     "fwDisplay": "09.00"
@@ -9724,10 +12202,24 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA10594",
+    "title": "TEKKEN™8",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 09.96"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA18536",
     "title": "TEKKEN™8 DEMO",
     "minFw": 8.64,
     "fwDisplay": "08.64"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA14723",
+    "title": "THE CREW™ MOTORFEST",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -9759,6 +12251,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA12405",
+    "title": "THE FINALS",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA04649",
     "title": "THE HOUSE OF THE DEAD: Remake",
     "minFw": 7.1,
@@ -9766,10 +12265,31 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA02214",
+    "title": "THE KING OF FIGHTERS XV",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA02213",
     "title": "THE KING OF FIGHTERS XV",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA14288",
+    "title": "THE KING OF FIGHTERS XV DEMO",
+    "minFw": 7.0,
+    "fwDisplay": "07.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA14287",
+    "title": "THE KING OF FIGHTERS XV 体験版",
+    "minFw": 6.8,
+    "fwDisplay": "06.80"
   },
   {
     "platform": "PS5",
@@ -9787,8 +12307,22 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA04353",
+    "title": "TOEM",
+    "minFw": 7.64,
+    "fwDisplay": "07.64"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA19602",
     "title": "TOKYO PSYCHODEMIC",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA31606",
+    "title": "TVer",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -9819,6 +12353,13 @@
     "title": "Tails of Iron 2: Whiskers of Winter",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA03108",
+    "title": "Tales of ARISE Demo Version",
+    "minFw": 3.32,
+    "fwDisplay": "03.32"
   },
   {
     "platform": "PS5",
@@ -9871,6 +12412,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA04892",
+    "title": "Tchia",
+    "minFw": 9.0,
+    "fwDisplay": "09.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA08244",
     "title": "Tchia",
     "minFw": 9.0,
@@ -9885,10 +12433,24 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA15247",
+    "title": "Teardown",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 09.96"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA25519",
     "title": "Techno Banter",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA06731",
+    "title": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
+    "minFw": 9.64,
+    "fwDisplay": "09.64"
   },
   {
     "platform": "PS5",
@@ -9899,10 +12461,38 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA25582",
+    "title": "Teenage Mutant Ninja Turtles: Splintered Fate Casey Jones & the Junkyard Jam",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA04490",
+    "title": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
+    "minFw": 6.8,
+    "fwDisplay": "06.80"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA07704",
+    "title": "Tekken 2",
+    "minFw": 9.32,
+    "fwDisplay": "09.32"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA07703",
     "title": "Tekken 2",
     "minFw": 9.32,
     "fwDisplay": "09.32"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA07708",
+    "title": "Tekken 6",
+    "minFw": 7.96,
+    "fwDisplay": "07.96"
   },
   {
     "platform": "PS5",
@@ -9920,6 +12510,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA01801",
+    "title": "Temtem",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 02.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA14459",
     "title": "Ten Dates",
     "minFw": 8.96,
@@ -9927,14 +12524,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02020",
+    "ppsa": "PPSA02019",
     "title": "Tennis World Tour 2",
     "minFw": 3.32,
     "fwDisplay": "03.32"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02019",
+    "ppsa": "PPSA02020",
     "title": "Tennis World Tour 2",
     "minFw": 3.32,
     "fwDisplay": "03.32"
@@ -10025,6 +12622,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA34037",
+    "title": "The Angry Video Game Nerd 8-bit (Demo)",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA05082",
     "title": "The Artful Escape",
     "minFw": 4.8,
@@ -10034,15 +12638,15 @@
     "platform": "PS5",
     "ppsa": "PPSA02593",
     "title": "The Ascent",
-    "minFw": 5.8,
-    "fwDisplay": "05.80"
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
     "ppsa": "PPSA02592",
-    "title": "The Ascent - CYBER HEIST",
-    "minFw": 5.8,
-    "fwDisplay": "05.80"
+    "title": "The Ascent",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -10054,13 +12658,6 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA03353",
-    "title": "The Callisto Protocol™",
-    "minFw": 1.0,
-    "fwDisplay": "01.00"
-  },
-  {
-    "platform": "PS5",
-    "ppsa": "PPSA03352",
     "title": "The Callisto Protocol™",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -10123,14 +12720,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02017",
+    "ppsa": "PPSA02018",
     "title": "The Elder Scrolls Online",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02018",
+    "ppsa": "PPSA02017",
     "title": "The Elder Scrolls Online",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -10151,17 +12748,17 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA20953",
+    "title": "The Exit 9",
+    "minFw": 8.64,
+    "fwDisplay": "08.64"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA25530",
     "title": "The Exit Project: Backstreets",
     "minFw": 1.0,
     "fwDisplay": "01.00"
-  },
-  {
-    "platform": "PS5",
-    "ppsa": "PPSA06230",
-    "title": "The Expanse: A Telltale Series",
-    "minFw": 7.32,
-    "fwDisplay": "07.32 ➔ 08.00"
   },
   {
     "platform": "PS5",
@@ -10172,8 +12769,22 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA06230",
+    "title": "The Expanse: Archangel",
+    "minFw": 7.32,
+    "fwDisplay": "07.32 ➔ 08.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA26290",
     "title": "The First Berserker: Khazan DEMO",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA13466",
+    "title": "The First Descendant",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -10183,6 +12794,20 @@
     "title": "The First Descendant",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA16228",
+    "title": "The First Descendant",
+    "minFw": 8.0,
+    "fwDisplay": "08.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA03134",
+    "title": "The Forgotten City",
+    "minFw": 5.0,
+    "fwDisplay": "05.00"
   },
   {
     "platform": "PS5",
@@ -10207,6 +12832,20 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA04580",
+    "title": "The Gardens Between",
+    "minFw": 9.32,
+    "fwDisplay": "09.32"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA06426",
+    "title": "The Invincible",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA06425",
     "title": "The Invincible",
     "minFw": 1.0,
@@ -10228,6 +12867,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA20683",
+    "title": "The Last Case of Benedict Fox",
+    "minFw": 8.96,
+    "fwDisplay": "08.96"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA03396",
     "title": "The Last of Us™ Part I",
     "minFw": 1.0,
@@ -10237,6 +12883,13 @@
     "platform": "PS5",
     "ppsa": "PPSA07642",
     "title": "The Last of Us™ Part I",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA15508",
+    "title": "The Last of Us™ Part II Remastered",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -10263,6 +12916,48 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA30770",
+    "title": "The Legend of Heroes: Trails beyond the Horizon Battle Demo",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA30768",
+    "title": "The Legend of Heroes: Trails beyond the Horizon Story Demo",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA26104",
+    "title": "The Legend of Heroes: Trails through Daybreak II Battle Demo",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA26102",
+    "title": "The Legend of Heroes: Trails through Daybreak II Story Demo",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA06366",
+    "title": "The Lord of the Rings: Gollum™",
+    "minFw": 7.64,
+    "fwDisplay": "07.64"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA08416",
+    "title": "The Lord of the Rings: Gollum™ - Art Exhibition",
+    "minFw": 7.1,
+    "fwDisplay": "07.01"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA16617",
     "title": "The Lord of the Rings: Return to Moria",
     "minFw": 1.0,
@@ -10284,10 +12979,24 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA03718",
+    "title": "The Medium",
+    "minFw": 5.2,
+    "fwDisplay": "05.02"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA03717",
     "title": "The Medium",
     "minFw": 5.2,
     "fwDisplay": "05.02"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA16110",
+    "title": "The Mortuary Assistant",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -10300,6 +13009,20 @@
     "platform": "PS5",
     "ppsa": "PPSA07148",
     "title": "The Outer Worlds: Spacer's Choice Edition",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA07149",
+    "title": "The Outer Worlds: Spacer's Choice Edition",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA05004",
+    "title": "The Outlast Trials",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -10326,14 +13049,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02408",
+    "ppsa": "PPSA02854",
     "title": "The Pedestrian",
     "minFw": 3.0,
     "fwDisplay": "03.00"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02854",
+    "ppsa": "PPSA02408",
     "title": "The Pedestrian",
     "minFw": 3.0,
     "fwDisplay": "03.00"
@@ -10354,6 +13077,27 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA06225",
+    "title": "The Quarry",
+    "minFw": 5.2,
+    "fwDisplay": "05.02 ➔ 07.32"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA28155",
+    "title": "The Rogue Prince of Persia",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA29348",
+    "title": "The Seven Deadly Sins: Origin",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA01771",
     "title": "The Sinking City",
     "minFw": 1.0,
@@ -10362,13 +13106,6 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA02921",
-    "title": "The Sinking City",
-    "minFw": 1.0,
-    "fwDisplay": "01.00 ➔ 02.48"
-  },
-  {
-    "platform": "PS5",
-    "ppsa": "PPSA01772",
     "title": "The Sinking City",
     "minFw": 1.0,
     "fwDisplay": "01.00 ➔ 02.48"
@@ -10386,6 +13123,13 @@
     "title": "The Song Out of Space",
     "minFw": 4.3,
     "fwDisplay": "04.03"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA11187",
+    "title": "The Spidy Quiz",
+    "minFw": 6.0,
+    "fwDisplay": "06.00"
   },
   {
     "platform": "PS5",
@@ -10410,6 +13154,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA05888",
+    "title": "The Talos Principle 2",
+    "minFw": 9.96,
+    "fwDisplay": "09.96"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA05887",
     "title": "The Talos Principle 2",
     "minFw": 9.96,
@@ -10424,6 +13175,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA05328",
+    "title": "The Texas Chain Saw Massacre",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA24381",
     "title": "The Thing: Remastered",
     "minFw": 1.0,
@@ -10431,24 +13189,45 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA10407",
-    "title": "The Witcher 3: Wild Hunt",
-    "minFw": 6.8,
-    "fwDisplay": "06.80 ➔ 07.64"
+    "ppsa": "PPSA07680",
+    "title": "The Walking Dead: Saints & Sinners - Chapter 2: Retribution",
+    "minFw": 7.32,
+    "fwDisplay": "07.32"
   },
   {
     "platform": "PS5",
     "ppsa": "PPSA10408",
     "title": "The Witcher 3: Wild Hunt",
-    "minFw": 6.8,
-    "fwDisplay": "06.80 ➔ 07.64"
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA10409",
+    "title": "The Witcher 3: Wild Hunt",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA10407",
+    "title": "The Witcher 3: Wild Hunt",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
     "ppsa": "PPSA03972",
     "title": "The Witcher 3: Wild Hunt - Complete Edition",
-    "minFw": 7.64,
-    "fwDisplay": "07.64"
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA03977",
+    "title": "The Witcher 3: Wild Hunt - Complete Edition",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -10459,15 +13238,29 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA05102",
+    "title": "This War of Mine: Final Cut",
+    "minFw": 4.8,
+    "fwDisplay": "04.80 ➔ 04.81"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA14358",
     "title": "Thrillville",
-    "minFw": 9.64,
-    "fwDisplay": "09.64"
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
     "ppsa": "PPSA14360",
     "title": "Thrillville: Off the Rails",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA28508",
+    "title": "Through the Nightmares",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -10487,6 +13280,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA05213",
+    "title": "Thymesia",
+    "minFw": 6.2,
+    "fwDisplay": "06.02"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA05214",
     "title": "Thymesia",
     "minFw": 6.2,
@@ -10496,8 +13296,8 @@
     "platform": "PS5",
     "ppsa": "PPSA23799",
     "title": "TimeSplitters",
-    "minFw": 9.96,
-    "fwDisplay": "09.96"
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -10557,14 +13357,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01396",
+    "ppsa": "PPSA01397",
     "title": "Tom Clancy's Rainbow Six® Siege",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01397",
+    "ppsa": "PPSA01396",
     "title": "Tom Clancy's Rainbow Six® Siege",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -10580,6 +13380,13 @@
     "platform": "PS5",
     "ppsa": "PPSA01401",
     "title": "Tom Clancy's Rainbow Six® Siege",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA16902",
+    "title": "Tomb Raider I-III Remastered Starring Lara Croft",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -10608,19 +13415,19 @@
     "platform": "PS5",
     "ppsa": "PPSA22453",
     "title": "Tomb Raider: Legend",
-    "minFw": 9.64,
-    "fwDisplay": "09.64"
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02176",
+    "ppsa": "PPSA02177",
     "title": "Tony Hawk's™ Pro Skater™ 1 + 2",
     "minFw": 2.8,
     "fwDisplay": "02.80"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02177",
+    "ppsa": "PPSA02176",
     "title": "Tony Hawk's™ Pro Skater™ 1 + 2",
     "minFw": 2.8,
     "fwDisplay": "02.80"
@@ -10649,6 +13456,13 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA06081",
+    "title": "Totally Accurate Battle Simulator",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA06082",
     "title": "Totally Accurate Battle Simulator",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -10701,6 +13515,13 @@
     "title": "Trackmania",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA08380",
+    "title": "Trailmakers",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 09.64"
   },
   {
     "platform": "PS5",
@@ -10760,6 +13581,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA02855",
+    "title": "Tribes of Midgard",
+    "minFw": 7.96,
+    "fwDisplay": "07.96"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA01410",
     "title": "Tribes of Midgard",
     "minFw": 7.96,
@@ -10767,10 +13595,24 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02855",
-    "title": "Tribes of Midgard",
-    "minFw": 7.96,
-    "fwDisplay": "07.96"
+    "ppsa": "PPSA38481",
+    "title": "Tricky Doors",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA05682",
+    "title": "Tropico 6",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA23211",
+    "title": "Trust No One Demo",
+    "minFw": 9.32,
+    "fwDisplay": "09.32"
   },
   {
     "platform": "PS5",
@@ -10796,6 +13638,13 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA03054",
+    "title": "Tunic",
+    "minFw": 6.2,
+    "fwDisplay": "06.02"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA03055",
     "title": "Tunic",
     "minFw": 6.2,
     "fwDisplay": "06.02"
@@ -10886,6 +13735,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA01851",
+    "title": "U-NEXT",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA04937",
     "title": "UEFA.tv",
     "minFw": 1.0,
@@ -10893,10 +13749,45 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA04935",
+    "title": "UEFA.tv",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA04936",
+    "title": "UEFA.tv",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA13238",
+    "title": "UFC Fightpass",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA13239",
     "title": "UFC Fightpass",
-    "minFw": 6.2,
-    "fwDisplay": "06.02"
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA07746",
+    "title": "UFC Fightpass",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA21422",
+    "title": "UFL",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -10904,6 +13795,20 @@
     "title": "UNBEATABLE",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA24473",
+    "title": "UNDEFEATED",
+    "minFw": 9.96,
+    "fwDisplay": "09.96"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA15316",
+    "title": "UNO®",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 09.32"
   },
   {
     "platform": "PS5",
@@ -10915,7 +13820,7 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA01617",
-    "title": "Ultimate Upgrade Bundle Tracker",
+    "title": "Ultimate Edition Day 1 Tracker",
     "minFw": 1.2,
     "fwDisplay": "01.20 ➔ 06.02"
   },
@@ -10935,7 +13840,21 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA13480",
+    "title": "Ultrawings 2",
+    "minFw": 8.96,
+    "fwDisplay": "08.96"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA16280",
+    "title": "Ultros",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA14348",
     "title": "Ultros",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -10944,6 +13863,13 @@
     "platform": "PS5",
     "ppsa": "PPSA05389",
     "title": "Uncharted™: Coleção Legado dos Ladrões",
+    "minFw": 5.8,
+    "fwDisplay": "05.80"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA05684",
+    "title": "Uncharted™: Legacy of Thieves Collection",
     "minFw": 5.8,
     "fwDisplay": "05.80"
   },
@@ -10963,6 +13889,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA21914",
+    "title": "Undisputed",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA25931",
     "title": "Undying",
     "minFw": 1.0,
@@ -10972,15 +13905,15 @@
     "platform": "PS5",
     "ppsa": "PPSA03168",
     "title": "UniPlex",
-    "minFw": 6.2,
-    "fwDisplay": "06.02"
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
     "ppsa": "PPSA03259",
     "title": "UniPlex",
-    "minFw": 5.0,
-    "fwDisplay": "05.00"
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -11019,13 +13952,6 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA06471",
-    "title": "Until Then",
-    "minFw": 1.0,
-    "fwDisplay": "01.00"
-  },
-  {
-    "platform": "PS5",
     "ppsa": "PPSA06470",
     "title": "Until Then",
     "minFw": 1.0,
@@ -11033,7 +13959,21 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA06471",
+    "title": "Until Then",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA16263",
+    "title": "V Rising",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 09.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA16262",
     "title": "V Rising",
     "minFw": 1.0,
     "fwDisplay": "01.00 ➔ 09.00"
@@ -11089,10 +14029,24 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA07302",
+    "title": "Vampire The Masquerade : Swansong",
+    "minFw": 7.1,
+    "fwDisplay": "07.01"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA07303",
     "title": "Vampire The Masquerade : Swansong",
     "minFw": 7.1,
     "fwDisplay": "07.01"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA05142",
+    "title": "Vampire: The Masquerade - Bloodhunt",
+    "minFw": 7.32,
+    "fwDisplay": "07.32"
   },
   {
     "platform": "PS5",
@@ -11103,7 +14057,7 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA05142",
+    "ppsa": "PPSA03078",
     "title": "Vampire: The Masquerade - Bloodhunt",
     "minFw": 7.32,
     "fwDisplay": "07.32"
@@ -11152,6 +14106,20 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA16491",
+    "title": "Viewfinder Demo",
+    "minFw": 7.64,
+    "fwDisplay": "07.64"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA16490",
+    "title": "Viewfinder Demo",
+    "minFw": 7.64,
+    "fwDisplay": "07.64"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA19985",
     "title": "Visions of Mana DEMO",
     "minFw": 9.96,
@@ -11159,17 +14127,17 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01868",
-    "title": "Vudu Movies and TV",
+    "ppsa": "PPSA25843",
+    "title": "WARRIORS: Abyss",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA25843",
-    "title": "WARRIORS: Abyss",
-    "minFw": 1.0,
-    "fwDisplay": "01.00"
+    "ppsa": "PPSA03335",
+    "title": "WATCHA",
+    "minFw": 4.3,
+    "fwDisplay": "04.03"
   },
   {
     "platform": "PS5",
@@ -11181,6 +14149,13 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA07837",
+    "title": "WILD HEARTS",
+    "minFw": 7.97,
+    "fwDisplay": "07.97"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA07836",
     "title": "WILD HEARTS",
     "minFw": 7.97,
     "fwDisplay": "07.97"
@@ -11222,6 +14197,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA09519",
+    "title": "WUCHANG: Fallen Feathers",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA20641",
     "title": "WW2 Rebuilder",
     "minFw": 8.96,
@@ -11229,8 +14211,43 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA03150",
+    "title": "WWE 2K22",
+    "minFw": 7.32,
+    "fwDisplay": "07.32"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA08106",
+    "title": "WWE 2K23",
+    "minFw": 8.32,
+    "fwDisplay": "08.32"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA16307",
+    "title": "WWE 2K24",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA22695",
     "title": "WWE 2K25",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA22696",
+    "title": "WWE 2K25",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA34299",
+    "title": "WWE 2K26",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -11250,6 +14267,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA05621",
+    "title": "Wanted: Dead",
+    "minFw": 9.0,
+    "fwDisplay": "09.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA18513",
     "title": "War Robots: Frontiers",
     "minFw": 1.0,
@@ -11257,14 +14281,14 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01948",
+    "ppsa": "PPSA01950",
     "title": "War Thunder",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01950",
+    "ppsa": "PPSA01948",
     "title": "War Thunder",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -11313,6 +14337,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA07247",
+    "title": "Warhammer 40,000: Boltgun",
+    "minFw": 9.32,
+    "fwDisplay": "09.32 ➔ 09.64"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA21255",
     "title": "Warhammer 40,000: Darktide",
     "minFw": 1.0,
@@ -11327,15 +14358,22 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01446",
+    "ppsa": "PPSA06926",
+    "title": "Warhammer Age of Sigmar: Realms of Ruin",
+    "minFw": 9.0,
+    "fwDisplay": "09.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01445",
     "title": "Warhammer: Chaosbane - Slayer Edition",
     "minFw": 2.38,
     "fwDisplay": "02.38"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01445",
-    "title": "Warhammer: Chaosbane Enhanced Edition",
+    "ppsa": "PPSA01446",
+    "title": "Warhammer: Chaosbane - Slayer Edition",
     "minFw": 2.38,
     "fwDisplay": "02.38"
   },
@@ -11348,14 +14386,21 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01487",
+    "ppsa": "PPSA01501",
+    "title": "Watch Dogs®: Legion",
+    "minFw": 8.32,
+    "fwDisplay": "08.32"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA01489",
     "title": "Watch Dogs®: Legion",
     "minFw": 2.0,
     "fwDisplay": "02.00 ➔ 08.32"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA01489",
+    "ppsa": "PPSA01487",
     "title": "Watch Dogs®: Legion",
     "minFw": 2.0,
     "fwDisplay": "02.00 ➔ 08.32"
@@ -11370,13 +14415,6 @@
   {
     "platform": "PS5",
     "ppsa": "PPSA01500",
-    "title": "Watch Dogs®: Legion",
-    "minFw": 8.32,
-    "fwDisplay": "08.32"
-  },
-  {
-    "platform": "PS5",
-    "ppsa": "PPSA01501",
     "title": "Watch Dogs®: Legion",
     "minFw": 8.32,
     "fwDisplay": "08.32"
@@ -11418,13 +14456,6 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA10887",
-    "title": "Weird West",
-    "minFw": 7.1,
-    "fwDisplay": "07.01"
-  },
-  {
-    "platform": "PS5",
     "ppsa": "PPSA10886",
     "title": "Weird West",
     "minFw": 7.1,
@@ -11432,10 +14463,10 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02114",
-    "title": "Werewolf: The Apocalypse - Earthblood",
-    "minFw": 2.8,
-    "fwDisplay": "02.80"
+    "ppsa": "PPSA10887",
+    "title": "Weird West",
+    "minFw": 7.1,
+    "fwDisplay": "07.01"
   },
   {
     "platform": "PS5",
@@ -11446,10 +14477,31 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA02114",
+    "title": "Werewolf: The Apocalypse - Earthblood",
+    "minFw": 2.8,
+    "fwDisplay": "02.80"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA06207",
     "title": "What Remains of Edith Finch",
     "minFw": 5.16,
     "fwDisplay": "05.16"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA06208",
+    "title": "What Remains of Edith Finch",
+    "minFw": 5.16,
+    "fwDisplay": "05.16"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA23355",
+    "title": "Where Winds Meet",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -11488,6 +14540,27 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA20829",
+    "title": "Winning Post 10 2024 体験版",
+    "minFw": 8.96,
+    "fwDisplay": "08.96"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA27882",
+    "title": "Winning Post 10 2025 体験版",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA14165",
+    "title": "Winning Post 10 体験版",
+    "minFw": 6.8,
+    "fwDisplay": "06.80"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA08168",
     "title": "Witch College Bundle",
     "minFw": 5.16,
@@ -11502,10 +14575,10 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA09295",
-    "title": "Wo Long: Fallen Dynasty Demo",
-    "minFw": 5.8,
-    "fwDisplay": "05.80"
+    "ppsa": "PPSA08773",
+    "title": "Wo Long: Fallen Dynasty",
+    "minFw": 1.0,
+    "fwDisplay": "01.00 ➔ 08.64"
   },
   {
     "platform": "PS5",
@@ -11513,6 +14586,13 @@
     "title": "Wo Long: Fallen Dynasty Demo",
     "minFw": 6.8,
     "fwDisplay": "06.80"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA09295",
+    "title": "Wo Long: Fallen Dynasty Demo",
+    "minFw": 5.8,
+    "fwDisplay": "05.80"
   },
   {
     "platform": "PS5",
@@ -11527,6 +14607,13 @@
     "title": "Wo Long: Fallen Dynasty 共工髮冠",
     "minFw": 1.0,
     "fwDisplay": "01.00 ➔ 08.64"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA29413",
+    "title": "Wobbly Life",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -11565,13 +14652,6 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02068",
-    "title": "World of Tanks",
-    "minFw": 1.0,
-    "fwDisplay": "01.00"
-  },
-  {
-    "platform": "PS5",
     "ppsa": "PPSA02007",
     "title": "World of Tanks",
     "minFw": 1.0,
@@ -11579,14 +14659,28 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02219",
-    "title": "World of Warships: Legends",
+    "ppsa": "PPSA02068",
+    "title": "World of Tanks",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA23912",
+    "title": "World of Tanks: HEAT",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
     "ppsa": "PPSA02218",
+    "title": "World of Warships: Legends",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA02219",
     "title": "World of Warships: Legends",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -11656,6 +14750,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA03309",
+    "title": "Wreckfest",
+    "minFw": 5.8,
+    "fwDisplay": "05.80"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA03308",
     "title": "Wreckfest",
     "minFw": 5.8,
@@ -11691,6 +14792,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA31333",
+    "title": "YAKUZA KIWAMI 2",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA19153",
     "title": "YEAH! YOU WANT 'THOSE GAMES,' RIGHT? SO HERE YOU GO! NOW, LET'S SEE YOU CLEAR THEM!",
     "minFw": 9.32,
@@ -11705,24 +14813,10 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02383",
-    "title": "Yakuza: Like A Dragon",
-    "minFw": 2.8,
-    "fwDisplay": "02.80 ➔ 03.16"
-  },
-  {
-    "platform": "PS5",
     "ppsa": "PPSA09546",
     "title": "You Suck At Parking",
     "minFw": 8.96,
     "fwDisplay": "08.96"
-  },
-  {
-    "platform": "PS5",
-    "ppsa": "PPSA01650",
-    "title": "YouTube",
-    "minFw": 1.0,
-    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -11740,6 +14834,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA01650",
+    "title": "YouTube",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA21453",
     "title": "Ys X: Nordics Demo",
     "minFw": 1.0,
@@ -11747,14 +14848,21 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02502",
+    "ppsa": "PPSA02503",
     "title": "Yu-Gi-Oh! Master Duel",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02503",
+    "ppsa": "PPSA02504",
+    "title": "Yu-Gi-Oh! Master Duel",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA02502",
     "title": "Yu-Gi-Oh! Master Duel",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -11768,6 +14876,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA10231",
+    "title": "[DEMO] Star Wars: Tales from the Galaxy's Edge - Enhanced Edition",
+    "minFw": 6.2,
+    "fwDisplay": "06.02"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA03686",
     "title": "art of rally",
     "minFw": 1.0,
@@ -11775,14 +14890,35 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA03073",
-    "title": "eFootball™",
+    "ppsa": "PPSA16418",
+    "title": "discovery+",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA20656",
+    "title": "dアニメストア",
+    "minFw": 9.32,
+    "fwDisplay": "09.32"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA34472",
+    "title": "eBaseball™ ： PRO SPIRIT",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
     "ppsa": "PPSA03074",
+    "title": "eFootball™",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA03073",
     "title": "eFootball™",
     "minFw": 1.0,
     "fwDisplay": "01.00"
@@ -11831,8 +14967,22 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA36047",
+    "title": "thmanyah",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA22856",
     "title": "to a T",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA03793",
+    "title": "torne®",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -11866,17 +15016,17 @@
   },
   {
     "platform": "PS5",
-    "ppsa": "PPSA02411",
-    "title": "《天命2》：光殞年代",
-    "minFw": 1.0,
-    "fwDisplay": "01.00"
-  },
-  {
-    "platform": "PS5",
     "ppsa": "PPSA22107",
     "title": "どこかで見たあのゲームたちを棒人間で作ってみたけれど果たしてあなたはクリアできるのか2",
     "minFw": 9.32,
     "fwDisplay": "09.32"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA24155",
+    "title": "はじめてのグランツーリスモ®",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -11887,10 +15037,31 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA02906",
+    "title": "エターナル",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA13536",
+    "title": "キューティー ハック",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA02719",
     "title": "クロスクラッシュ",
     "minFw": 2.48,
     "fwDisplay": "02.48"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA35872",
+    "title": "グラディオ・モリ・デモ",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -11905,6 +15076,41 @@
     "title": "サンダーフラッシュ",
     "minFw": 2.48,
     "fwDisplay": "02.48"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA09551",
+    "title": "デビラビローグ 体験版",
+    "minFw": 5.8,
+    "fwDisplay": "05.80"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA02196",
+    "title": "トラックマニア",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA38202",
+    "title": "ニューヨーク・ミステリ・1ーズ：マフィアの秘密",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA38843",
+    "title": "ニューヨーク・ミステリーズ 3：魂のランタン",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA27761",
+    "title": "ハムスタープレイグラウンド",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -11933,6 +15139,27 @@
     "title": "ルインバース",
     "minFw": 2.8,
     "fwDisplay": "02.80"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA36113",
+    "title": "ロストランド7：リデンプション",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA34417",
+    "title": "ロスト・ランド・4：流浪の旅人",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA34552",
+    "title": "ロスト・ランド・5：氷の呪縛",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
   },
   {
     "platform": "PS5",
@@ -11992,6 +15219,13 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA02411",
+    "title": "天命2",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA04968",
     "title": "審判之逝：湮滅的記憶　體驗版",
     "minFw": 3.33,
@@ -12001,6 +15235,13 @@
     "platform": "PS5",
     "ppsa": "PPSA08458",
     "title": "崩壞：星穹鐵道",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA17956",
+    "title": "戦場のフーガ2 体験版",
     "minFw": 1.0,
     "fwDisplay": "01.00"
   },
@@ -12020,10 +15261,24 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA21983",
+    "title": "有名人のハック",
+    "minFw": 1.0,
+    "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA18976",
     "title": "東京都市謎案特搜事件簿 DEMO",
     "minFw": 1.0,
     "fwDisplay": "01.00"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA19039",
+    "title": "機動戦艦ガンドッグ 太陽系物語 体験版",
+    "minFw": 9.96,
+    "fwDisplay": "09.96"
   },
   {
     "platform": "PS5",
@@ -12069,6 +15324,20 @@
   },
   {
     "platform": "PS5",
+    "ppsa": "PPSA12447",
+    "title": "英雄伝説 黎の軌跡Ⅱ -CRIMSON SiN- ストーリー体験版",
+    "minFw": 6.2,
+    "fwDisplay": "06.02"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA12448",
+    "title": "英雄伝説 黎の軌跡Ⅱ -CRIMSON SiN- バトル体験版",
+    "minFw": 6.2,
+    "fwDisplay": "06.02"
+  },
+  {
+    "platform": "PS5",
     "ppsa": "PPSA02095",
     "title": "萊莎的鍊金工房２ ～失落傳說與秘密妖精～",
     "minFw": 2.0,
@@ -12080,5 +15349,12 @@
     "title": "風之少年 克羅諾亞 1&2 乘風歸來 體驗版",
     "minFw": 5.16,
     "fwDisplay": "05.16"
+  },
+  {
+    "platform": "PS5",
+    "ppsa": "PPSA14062",
+    "title": "龍が如く 維新！ 極 バトル体験版",
+    "minFw": 6.8,
+    "fwDisplay": "06.80"
   }
 ]
