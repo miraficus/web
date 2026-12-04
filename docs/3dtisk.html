@@ -153,7 +153,8 @@
             <span class="hint" id="powerPriceHint">Orientačně 6,30 Kč/kWh. Pro započtení elektřiny zadej cenu.</span>
           </label>
           <label>Opotřebení tiskárny (Kč/h)
-            <input id="wear" inputmode="decimal" value="0">
+            <input id="wear" inputmode="decimal" placeholder="5" aria-describedby="wearHint">
+            <span class="hint" id="wearHint">Orientačně 5 Kč/h. Sazbu zadej zvlášť pro každou tiskárnu.</span>
           </label>
           <label>Cena cívky (Kč)
             <input id="spoolPrice" data-save inputmode="decimal" placeholder="500" required>
@@ -250,7 +251,7 @@
       customNameLabel.hidden = selectedProfile !== 'custom';
       printerName.value = profile.name ?? '';
       wattsField.value = profile.watts ?? defaults.watts;
-      wearField.value = profile.wear ?? '0';
+      wearField.value = profile.wear ?? '';
       powerHintText.textContent = defaults.source
         ? 'Předvolba odhaduje průměr při tisku PLA. Příkon se mění podle materiálu a teplot, hodnotu můžeš upravit.'
         : 'Zadej průměrný příkon tiskárny při tisku ve wattech.';
