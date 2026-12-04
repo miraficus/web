@@ -2,6 +2,7 @@
 <html lang="cs">
 <head>
   <meta charset="UTF-8" />
+  <link rel="stylesheet" href="typografie.css">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Mira – Drink Tracker</title>
 
@@ -23,7 +24,6 @@
     }
 
     body {
-        font-family: system-ui, sans-serif;
         background: var(--bg);
         color: var(--text);
         margin: 0;
@@ -70,7 +70,7 @@
 
     .person-header { display: flex; gap: 8px; margin-bottom: 12px; }
     .person input {
-        flex-grow: 1; font-size: 16px; padding: 8px;
+        flex-grow: 1; min-width: 0; font-size: 16px; padding: 8px;
         background: transparent; border: 1px solid var(--border);
         color: var(--text); border-radius: 6px;
     }

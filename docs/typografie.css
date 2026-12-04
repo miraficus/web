@@ -1,0 +1,18 @@
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400..800&family=Roboto:wght@400..800&display=swap");
+
+:root {
+    --site-font: "JetBrains Mono", Roboto, Arial, sans-serif;
+    --md-ref-typeface-brand: var(--site-font);
+    --md-ref-typeface-plain: var(--site-font);
+}
+
+body {
+    font-family: var(--site-font);
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}

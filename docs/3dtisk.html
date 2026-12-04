@@ -2,6 +2,7 @@
 <html lang="cs">
 <head>
   <meta charset="UTF-8">
+  <link rel="stylesheet" href="typografie.css">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kalkulačka 3D tisku</title>
   <script>
@@ -48,13 +49,12 @@
       padding: 16px;
       background: var(--bg);
       color: var(--text);
-      font: 1rem/1.5 system-ui, sans-serif;
+      line-height: 1.5;
     }
 
     main { max-width: 760px; margin: auto; }
     header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
     a { color: var(--primary); }
-    button, input, select { font: inherit; }
     #themeToggle {
       border: 0;
       border-radius: 8px;
