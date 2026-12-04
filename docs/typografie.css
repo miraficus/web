@@ -16,3 +16,22 @@ select,
 textarea {
     font-family: inherit;
 }
+
+.home-link {
+    display: inline-block;
+    padding: 6px 10px;
+    border: 1px solid currentColor;
+    border-radius: 8px;
+    color: var(--text);
+    font-size: .9rem;
+    text-decoration: none;
+}
+
+.home-link:hover {
+    text-decoration: underline;
+}
+
+.home-link:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
