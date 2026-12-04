@@ -25,17 +25,21 @@ ssl_context.verify_mode = ssl.CERT_NONE
 def parse_system_ver(system_ver_str):
     """Převede číslování Sony na reálnou verzi PS5 FW"""
     try:
-        val = int(system_ver_str)
-        major = (val >> 24) & 0xFF
-        minor = (val >> 16) & 0xFF
+        value = int(system_ver_str)
+        if not 0 <= value <= 0xFFFFFFFF:
+            return None, None
 
-        if major > 13 or major == 0:
+        # Sony ukládá číslice verze v BCD, např. 0x14230000 pro 14.23.
+        major = f"{(value >> 24) & 0xFF:02x}"
+        minor = f"{(value >> 16) & 0xFF:02x}"
+        if not (major + minor).isdecimal():
+            return None, None
+        if major == "00":
             return "01.00", 1.0
 
-        formatted_str = f"{major:02d}.{minor:02d}"
-        formatted_float = float(f"{major}.{minor}")
-        return formatted_str, formatted_float
-    except Exception:
+        formatted = f"{major}.{minor}"
+        return formatted, float(formatted)
+    except (TypeError, ValueError):
         return None, None
 
 def fetch_xml_all_versions(url):

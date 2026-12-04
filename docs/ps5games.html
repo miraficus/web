@@ -196,6 +196,15 @@
                 <option value="13.00">13.00.00</option>
                 <option value="13.20">13.20.00</option>
                 <option value="13.40">13.40.00</option>
+                <option value="13.42">13.42.00</option>
+                <option value="13.60">13.60.00</option>
+                <option value="14.00">14.00.00</option>
+                <option value="14.10">14.10.00</option>
+                <option value="14.20">14.20.00</option>
+                <option value="14.22">14.22.00</option>
+                <option value="14.23">14.23.00</option>
+                <option value="14.40">14.40.00</option>
+                <option value="current">Aktuální</option>
             </select>
         </div>
     </div>
@@ -278,13 +287,14 @@ async function loadGamesData() {
 
 function renderGames() {
     const selectedPlatform = document.getElementById("platformSelect").value;
-    const selectedFW = parseFloat(document.getElementById("fwSelect").value);
+    const selectedFW = document.getElementById("fwSelect").value;
+    const maxFW = selectedFW === "current" ? Infinity : Number(selectedFW);
     const tbody = document.getElementById("gameList");
     
     tbody.innerHTML = "";
 
     const filteredGames = gamesData.filter(game => {
-        return game.platform === selectedPlatform && game.minFw <= selectedFW;
+        return game.platform === selectedPlatform && game.minFw <= maxFW;
     });
 
     filteredGames.forEach(game => {
