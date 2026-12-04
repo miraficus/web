@@ -10,7 +10,12 @@
     }
 
     function writeLocal(key, value) {
-      try { localStorage.setItem(key, value); } catch { /* Výpočet funguje i bez úložiště. */ }
+      try {
+        localStorage.setItem(key, value);
+        return true;
+      } catch {
+        return false;
+      }
     }
 
     const savedTheme = readLocal('theme');
@@ -104,6 +109,33 @@
     }
 
     dd { margin: 0; text-align: right; }
+    .history-actions { display: flex; flex-wrap: wrap; align-items: end; gap: 8px; }
+    .history-actions label { flex: 1 1 220px; }
+    .action, .history-entry {
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--bg);
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .action:disabled { opacity: .5; cursor: default; }
+    #saveHistory { border-color: var(--primary); }
+    #historyStatus { margin: 8px 0 0; }
+    #historyStatus:empty { display: none; }
+    #historyList { display: grid; gap: 8px; list-style: none; padding: 0; margin-bottom: 0; }
+    .history-entry {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 2px 12px;
+      align-items: baseline;
+      text-align: left;
+      width: 100%;
+    }
+
+    .history-entry strong { overflow-wrap: anywhere; }
+    .history-entry .hint { grid-column: 1 / -1; }
   </style>
 </head>
 <body>
@@ -112,7 +144,7 @@
       <a href="./">← Zpět na hlavní stránku</a>
       <button id="themeToggle" type="button" aria-label="Přepnout barevný motiv"></button>
     </header>
-    <h1>Kalkulačka 3D tisku</h1>
+    <h1 id="pageTitle" tabindex="-1">Kalkulačka 3D tisku</h1>
 
     <form id="calculator" novalidate>
       <section class="card" aria-labelledby="jobTitle">
@@ -186,6 +218,20 @@
         <div><dt>Náklady celkem</dt><dd id="baseCost">—</dd></div>
         <div><dt>Přirážka</dt><dd id="markupCost">—</dd></div>
       </dl>
+    </section>
+    <section class="card" aria-labelledby="historyTitle">
+      <h2 id="historyTitle">Historie výtisků</h2>
+      <p class="hint">Historie se ukládá v tomto prohlížeči. Kliknutím na záznam načteš původní údaje pro opakovaný tisk.</p>
+      <form class="history-actions" id="historyForm">
+        <label>Název výtisku
+          <input id="printName" maxlength="120" placeholder="Např. Držák na ovladače" required>
+        </label>
+        <button class="action" id="saveHistory" type="submit">Uložit výtisk</button>
+        <button class="action" id="exportHistory" type="button" disabled>Export CSV</button>
+      </form>
+      <p class="hint" id="historyStatus" role="status"></p>
+      <p class="hint" id="historySummary"></p>
+      <ul id="historyList"></ul>
     </section>
   </main>
 
@@ -325,7 +371,132 @@
 
       status.textContent = '';
       renderCosts(costs);
+      return { costs, grams, hours, minutes, watts, powerPrice, wear, spoolPrice, spoolGrams, markup };
     }
+
+    const historyKey = '3d-print-history';
+    const historyForm = document.getElementById('historyForm');
+    const historyName = document.getElementById('printName');
+    const historyStatus = document.getElementById('historyStatus');
+    const historySummary = document.getElementById('historySummary');
+    const historyList = document.getElementById('historyList');
+    const exportHistory = document.getElementById('exportHistory');
+    const dateFormat = new Intl.DateTimeFormat('cs-CZ', { dateStyle: 'medium' });
+    const decimalFormat = new Intl.NumberFormat('cs-CZ', { useGrouping: false, maximumFractionDigits: 2 });
+    const historyFields = ['grams', 'hours', 'minutes', 'watts', 'powerPrice', 'wear', 'spoolPrice', 'spoolGrams', 'markup'];
+
+    function readHistory() {
+      try {
+        const entries = JSON.parse(readLocal(historyKey));
+        return Array.isArray(entries) ? entries : [];
+      } catch {
+        return [];
+      }
+    }
+
+    let historyEntries = readHistory();
+
+    function restorePrint(entry) {
+      selectedProfile = entry.profile;
+      showPrinterProfile();
+      printerName.value = entry.printer;
+      for (const id of historyFields) {
+        document.getElementById(id).value = entry.inputs[id];
+      }
+      historyName.value = entry.name;
+      calculate();
+      document.getElementById('pageTitle').focus();
+    }
+
+    function renderHistory() {
+      historyList.replaceChildren();
+      exportHistory.disabled = historyEntries.length === 0;
+      const total = historyEntries.reduce((sum, entry) => sum + entry.result.costs[5], 0);
+      historySummary.textContent = historyEntries.length
+        ? `Záznamů: ${historyEntries.length} · Součet vypočtených cen: ${currency.format(total)}`
+        : 'Zatím tu nejsou žádné výtisky.';
+
+      for (const entry of historyEntries) {
+        const item = document.createElement('li');
+        const button = document.createElement('button');
+        const title = document.createElement('strong');
+        const price = document.createElement('span');
+        const details = document.createElement('span');
+        button.type = 'button';
+        button.className = 'history-entry';
+        title.textContent = entry.name;
+        price.textContent = currency.format(entry.result.costs[5]);
+        details.className = 'hint';
+        const { grams, hours, minutes } = entry.result;
+        details.textContent = `${dateFormat.format(new Date(entry.date))} · ${entry.printer} · ${decimalFormat.format(grams)} g · ${hours} h ${minutes} min`;
+        button.append(title, price, details);
+        button.addEventListener('click', () => restorePrint(entry));
+        item.append(button);
+        historyList.append(item);
+      }
+    }
+
+    historyForm.addEventListener('submit', event => {
+      event.preventDefault();
+      const name = historyName.value.trim();
+      const result = calculate();
+      if (!name || !result) {
+        historyStatus.textContent = name ? 'Nejdřív doplň údaje pro výpočet ceny.' : 'Zadej název výtisku.';
+        return;
+      }
+
+      const printer = selectedProfile === 'custom'
+        ? printerName.value.trim() || 'Jiná tiskárna'
+        : profileSelect.selectedOptions[0].textContent;
+      const inputs = Object.fromEntries(historyFields.map(id => [id, document.getElementById(id).value]));
+      const entry = { name, date: new Date().toISOString(), profile: selectedProfile, printer, inputs, result };
+      const entries = [entry, ...readHistory()];
+      if (!writeLocal(historyKey, JSON.stringify(entries))) {
+        historyStatus.textContent = 'Záznam se nepodařilo uložit do prohlížeče.';
+        return;
+      }
+
+      historyEntries = entries;
+      historyStatus.textContent = `Uloženo: ${name}.`;
+      renderHistory();
+    });
+
+    function csvCell(value) {
+      if (typeof value === 'number') return decimalFormat.format(value);
+      const safe = /^[\s]*[=+@-]|^[\t\r\n]/.test(value) ? "'" + value : value;
+      return '"' + safe.replaceAll('"', '""') + '"';
+    }
+
+    exportHistory.addEventListener('click', () => {
+      const rows = [[
+        'Datum', 'Název', 'Tiskárna', 'Filament (g)', 'Doba tisku (min)', 'Příkon (W)',
+        'Elektřina (Kč/kWh)', 'Opotřebení (Kč/h)', 'Cena cívky (Kč)', 'Hmotnost cívky (g)',
+        'Přirážka (%)', 'Filament (Kč)', 'Elektřina (Kč)', 'Opotřebení (Kč)',
+        'Náklady (Kč)', 'Přirážka (Kč)', 'Výsledná cena (Kč)',
+      ]];
+      for (const entry of historyEntries) {
+        const { grams, hours, minutes, watts, powerPrice, wear, spoolPrice, spoolGrams, markup, costs } = entry.result;
+        rows.push([
+          entry.date, entry.name, entry.printer, grams, hours * 60 + minutes, watts,
+          powerPrice, wear, spoolPrice, spoolGrams, markup, ...costs,
+        ]);
+      }
+
+      const csv = rows.map(row => row.map(csvCell).join(';')).join('\r\n');
+      const url = URL.createObjectURL(new Blob(['\uFEFF', csv], { type: 'text/csv;charset=utf-8' }));
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = 'historie-3d-tisku.csv';
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    });
+
+    window.addEventListener('storage', event => {
+      if (event.key === historyKey || event.key === null) {
+        historyEntries = readHistory();
+        renderHistory();
+      }
+    });
 
     form.addEventListener('submit', event => event.preventDefault());
     profileSelect.addEventListener('change', () => {
@@ -351,6 +522,7 @@
       calculate();
     });
     calculate();
+    renderHistory();
   </script>
 </body>
 </html>
