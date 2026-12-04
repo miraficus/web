@@ -49,7 +49,7 @@
     main { max-width: 760px; margin: auto; }
     header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
     a { color: var(--primary); }
-    button, input { font: inherit; }
+    button, input, select { font: inherit; }
     #themeToggle {
       border: 0;
       border-radius: 8px;
@@ -78,7 +78,8 @@
     }
 
     label { display: grid; align-content: start; gap: 4px; }
-    input {
+    label[hidden], .hint[hidden] { display: none; }
+    input, select {
       width: 100%;
       padding: 8px;
       color: var(--text);
@@ -89,6 +90,7 @@
 
     :focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
     [aria-invalid="true"] { border-color: #e05260; }
+    #powerHint { margin: 12px 0 0; }
     #result { border-left: 4px solid var(--primary); }
     #total { color: var(--primary); font-size: clamp(1.7rem, 6vw, 2.4rem); font-weight: 750; }
     #status { margin: 0; }
@@ -115,7 +117,7 @@
     <form id="calculator" novalidate>
       <section class="card" aria-labelledby="jobTitle">
         <h2 id="jobTitle">Údaje o výtisku</h2>
-        <p class="hint">Z Bambu Studia opiš hmotnost filamentu ze sloupce „Celkem“ a celkový čas tisku.</p>
+        <p class="hint">Ze sliceru opiš celkovou hmotnost filamentu včetně podpěr a celkový čas tisku.</p>
         <div class="fields">
           <label>Spotřeba filamentu (g)
             <input id="grams" inputmode="decimal" placeholder="100,13" required>
@@ -133,17 +135,24 @@
         <h2 id="settingsTitle">Tiskárna a sazby</h2>
         <p class="hint">Tato nastavení se při úpravě automaticky ukládají do prohlížeče.</p>
         <div class="fields">
-          <label>Název tiskárny
-            <input id="printer" data-save value="Bambu Lab X1C">
+          <label>Tiskárna
+            <select id="printerProfile">
+              <option value="x1c">Bambu Lab X1 Carbon (X1C)</option>
+              <option value="ender3pro">Creality Ender 3 Pro</option>
+              <option value="custom">Jiná tiskárna</option>
+            </select>
+          </label>
+          <label id="customPrinterName" hidden>Název tiskárny
+            <input id="printer" placeholder="Např. Prusa MK4S">
           </label>
           <label>Průměrný příkon při tisku (W)
-            <input id="watts" data-save inputmode="decimal" value="0">
+            <input id="watts" inputmode="decimal" aria-describedby="powerHint">
           </label>
           <label>Cena elektřiny (Kč/kWh)
             <input id="powerPrice" data-save inputmode="decimal" value="0">
           </label>
           <label>Opotřebení tiskárny (Kč/h)
-            <input id="wear" data-save inputmode="decimal" value="0">
+            <input id="wear" inputmode="decimal" value="0">
           </label>
           <label>Cena cívky (Kč)
             <input id="spoolPrice" data-save inputmode="decimal" placeholder="500" required>
@@ -155,6 +164,10 @@
             <input id="markup" data-save inputmode="decimal" value="20">
           </label>
         </div>
+        <p class="hint" id="powerHint">
+          <span id="powerHintText"></span>
+          <a id="powerSource" hidden>Zdroj odhadu</a>
+        </p>
       </section>
     </form>
 
@@ -199,6 +212,57 @@
     for (const field of settings) {
       if (typeof savedSettings[field.id] === 'string') field.value = savedSettings[field.id];
     }
+
+    const profileSelect = document.getElementById('printerProfile');
+    const customNameLabel = document.getElementById('customPrinterName');
+    const powerHintText = document.getElementById('powerHintText');
+    const powerSource = document.getElementById('powerSource');
+    const printerName = document.getElementById('printer');
+    const wattsField = document.getElementById('watts');
+    const wearField = document.getElementById('wear');
+    const printerDefaults = {
+      x1c: { watts: '105', source: 'https://www.printsellertools.com/bambu-x1-carbon-power-consumption/' },
+      ender3pro: { watts: '120', source: 'https://www.reddit.com/r/Ender3Pro/comments/jh3de4/' },
+      custom: { watts: '' },
+    };
+
+    let selectedProfile = savedSettings.selectedProfile;
+    const printerProfiles = savedSettings.printerProfiles ?? {};
+    if (!Object.hasOwn(printerDefaults, selectedProfile)) {
+      const oldName = savedSettings.printer?.trim();
+      if (/^(?:Creality )?Ender[ -]?3 Pro$/i.test(oldName ?? '')) {
+        selectedProfile = 'ender3pro';
+      } else {
+        selectedProfile = !oldName || /^(?:Bambu Lab )?X1(?:C| Carbon)$/i.test(oldName) ? 'x1c' : 'custom';
+      }
+      printerProfiles[selectedProfile] = {
+        name: selectedProfile === 'custom' ? oldName : '',
+        watts: Number(savedSettings.watts?.replace(',', '.')) > 0 ? savedSettings.watts : undefined,
+        wear: savedSettings.wear,
+      };
+    }
+
+    function showPrinterProfile() {
+      const profile = printerProfiles[selectedProfile] ?? {};
+      const defaults = printerDefaults[selectedProfile];
+      profileSelect.value = selectedProfile;
+      customNameLabel.hidden = selectedProfile !== 'custom';
+      printerName.value = profile.name ?? '';
+      wattsField.value = profile.watts ?? defaults.watts;
+      wearField.value = profile.wear ?? '0';
+      powerHintText.textContent = defaults.source
+        ? 'Předvolba odhaduje průměr při tisku PLA. Příkon se mění podle materiálu a teplot, hodnotu můžeš upravit.'
+        : 'Zadej průměrný příkon tiskárny při tisku ve wattech.';
+      powerSource.hidden = !defaults.source;
+      if (defaults.source) powerSource.href = defaults.source;
+    }
+
+    function saveSettings() {
+      const values = Object.fromEntries([...settings].map(field => [field.id, field.value]));
+      writeLocal(settingsKey, JSON.stringify({ ...values, selectedProfile, printerProfiles }));
+    }
+
+    showPrinterProfile();
 
     const currency = new Intl.NumberFormat('cs-CZ', { style: 'currency', currency: 'CZK' });
     const outputIds = ['materialCost', 'energyCost', 'wearCost', 'baseCost', 'markupCost', 'total'];
@@ -262,10 +326,25 @@
     }
 
     form.addEventListener('submit', event => event.preventDefault());
+    profileSelect.addEventListener('change', () => {
+      selectedProfile = profileSelect.value;
+      showPrinterProfile();
+      saveSettings();
+      calculate();
+    });
+
     form.addEventListener('input', event => {
-      if (event.target.hasAttribute('data-save')) {
-        const values = Object.fromEntries([...settings].map(field => [field.id, field.value]));
-        writeLocal(settingsKey, JSON.stringify(values));
+      const field = event.target;
+      if (field === profileSelect) return;
+      if ([printerName, wattsField, wearField].includes(field)) {
+        printerProfiles[selectedProfile] = {
+          name: printerName.value,
+          watts: wattsField.value,
+          wear: wearField.value,
+        };
+        saveSettings();
+      } else if (field.hasAttribute('data-save')) {
+        saveSettings();
       }
       calculate();
     });
